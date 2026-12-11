@@ -1,0 +1,5066 @@
+{
+  "engine": "editorial_dtp_v5_chromium",
+  "volumes_count": 9,
+  "total_pages": 1523,
+  "animated_gifs": 75,
+  "sheets_count": 802,
+  "start_slot": 0,
+  "end_slot": 801,
+  "total_sheet_mb": 217.38,
+  "volumes": [
+    {
+      "vol": 1,
+      "file": "asaneko_v01.txt",
+      "title": "第1章：はじめにと学習ロードマップ",
+      "articles": 3,
+      "pages": 35,
+      "static_images": 14,
+      "animated_gifs": 0,
+      "first_gif_page": -1
+    },
+    {
+      "vol": 2,
+      "file": "asaneko_v02.txt",
+      "title": "第2章：VRChatアバター改変・Unity超入門",
+      "articles": 10,
+      "pages": 189,
+      "static_images": 122,
+      "animated_gifs": 9,
+      "first_gif_page": 10
+    },
+    {
+      "vol": 3,
+      "file": "asaneko_v03.txt",
+      "title": "第3章：Poiyomi Toon 基礎・ライティング・色調整",
+      "articles": 11,
+      "pages": 207,
+      "static_images": 179,
+      "animated_gifs": 5,
+      "first_gif_page": 70
+    },
+    {
+      "vol": 4,
+      "file": "asaneko_v04.txt",
+      "title": "第4章：透過・描画設定・輪郭・リムライト・発光",
+      "articles": 10,
+      "pages": 176,
+      "static_images": 144,
+      "animated_gifs": 9,
+      "first_gif_page": 18
+    },
+    {
+      "vol": 5,
+      "file": "asaneko_v05.txt",
+      "title": "第5章：質感・ツヤ・光沢・立体表現",
+      "articles": 10,
+      "pages": 215,
+      "static_images": 181,
+      "animated_gifs": 8,
+      "first_gif_page": 33
+    },
+    {
+      "vol": 6,
+      "file": "asaneko_v06.txt",
+      "title": "第6章：模様・エフェクト・アニメーション表現",
+      "articles": 17,
+      "pages": 390,
+      "static_images": 302,
+      "animated_gifs": 35,
+      "first_gif_page": 17
+    },
+    {
+      "vol": 7,
+      "file": "asaneko_v07.txt",
+      "title": "第7章：インタラクション・特殊描画・ユーティリティ",
+      "articles": 11,
+      "pages": 213,
+      "static_images": 185,
+      "animated_gifs": 9,
+      "first_gif_page": 13
+    },
+    {
+      "vol": 8,
+      "file": "asaneko_v08.txt",
+      "title": "第8章：シェーダー比較とバージョン進化",
+      "articles": 3,
+      "pages": 41,
+      "static_images": 5,
+      "animated_gifs": 0,
+      "first_gif_page": -1
+    },
+    {
+      "vol": 9,
+      "file": "asaneko_v09.txt",
+      "title": "第9章：創作論・マインドセット・VRChatコラム",
+      "articles": 7,
+      "pages": 57,
+      "static_images": 2,
+      "animated_gifs": 0,
+      "first_gif_page": -1
+    }
+  ],
+  "sheets": [
+    {
+      "slot": 0,
+      "file": "m0000.jpg",
+      "kind": "dtp_spread",
+      "bytes": 245767
+    },
+    {
+      "slot": 1,
+      "file": "m0001.jpg",
+      "kind": "dtp_spread",
+      "bytes": 267827
+    },
+    {
+      "slot": 2,
+      "file": "m0002.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299885
+    },
+    {
+      "slot": 3,
+      "file": "m0003.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313099
+    },
+    {
+      "slot": 4,
+      "file": "m0004.jpg",
+      "kind": "dtp_spread",
+      "bytes": 349029
+    },
+    {
+      "slot": 5,
+      "file": "m0005.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307758
+    },
+    {
+      "slot": 6,
+      "file": "m0006.jpg",
+      "kind": "dtp_spread",
+      "bytes": 359994
+    },
+    {
+      "slot": 7,
+      "file": "m0007.jpg",
+      "kind": "dtp_spread",
+      "bytes": 339734
+    },
+    {
+      "slot": 8,
+      "file": "m0008.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214882
+    },
+    {
+      "slot": 9,
+      "file": "m0009.jpg",
+      "kind": "dtp_spread",
+      "bytes": 306163
+    },
+    {
+      "slot": 10,
+      "file": "m0010.jpg",
+      "kind": "dtp_spread",
+      "bytes": 269550
+    },
+    {
+      "slot": 11,
+      "file": "m0011.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310352
+    },
+    {
+      "slot": 12,
+      "file": "m0012.jpg",
+      "kind": "dtp_spread",
+      "bytes": 331686
+    },
+    {
+      "slot": 13,
+      "file": "m0013.jpg",
+      "kind": "dtp_spread",
+      "bytes": 344740
+    },
+    {
+      "slot": 14,
+      "file": "m0014.jpg",
+      "kind": "dtp_spread",
+      "bytes": 308864
+    },
+    {
+      "slot": 15,
+      "file": "m0015.jpg",
+      "kind": "dtp_spread",
+      "bytes": 279130
+    },
+    {
+      "slot": 16,
+      "file": "m0016.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214101
+    },
+    {
+      "slot": 17,
+      "file": "m0017.jpg",
+      "kind": "dtp_spread",
+      "bytes": 77213
+    },
+    {
+      "slot": 18,
+      "file": "m0018.jpg",
+      "kind": "dtp_spread",
+      "bytes": 301242
+    },
+    {
+      "slot": 19,
+      "file": "m0019.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 7.41,
+      "bytes": 465413
+    },
+    {
+      "slot": 20,
+      "file": "m0020.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310781
+    },
+    {
+      "slot": 21,
+      "file": "m0021.jpg",
+      "kind": "dtp_spread",
+      "bytes": 274102
+    },
+    {
+      "slot": 22,
+      "file": "m0022.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299812
+    },
+    {
+      "slot": 23,
+      "file": "m0023.jpg",
+      "kind": "dtp_spread",
+      "bytes": 253333
+    },
+    {
+      "slot": 24,
+      "file": "m0024.jpg",
+      "kind": "dtp_spread",
+      "bytes": 292926
+    },
+    {
+      "slot": 25,
+      "file": "m0025.jpg",
+      "kind": "dtp_spread",
+      "bytes": 330009
+    },
+    {
+      "slot": 26,
+      "file": "m0026.jpg",
+      "kind": "dtp_spread",
+      "bytes": 340887
+    },
+    {
+      "slot": 27,
+      "file": "m0027.jpg",
+      "kind": "dtp_spread",
+      "bytes": 308563
+    },
+    {
+      "slot": 28,
+      "file": "m0028.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299095
+    },
+    {
+      "slot": 29,
+      "file": "m0029.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281712
+    },
+    {
+      "slot": 30,
+      "file": "m0030.jpg",
+      "kind": "dtp_spread",
+      "bytes": 284599
+    },
+    {
+      "slot": 31,
+      "file": "m0031.jpg",
+      "kind": "dtp_spread",
+      "bytes": 243274
+    },
+    {
+      "slot": 32,
+      "file": "m0032.jpg",
+      "kind": "dtp_spread",
+      "bytes": 250277
+    },
+    {
+      "slot": 33,
+      "file": "m0033.jpg",
+      "kind": "dtp_spread",
+      "bytes": 362895
+    },
+    {
+      "slot": 34,
+      "file": "m0034.jpg",
+      "kind": "dtp_spread",
+      "bytes": 243447
+    },
+    {
+      "slot": 35,
+      "file": "m0035.jpg",
+      "kind": "dtp_spread",
+      "bytes": 288133
+    },
+    {
+      "slot": 36,
+      "file": "m0036.jpg",
+      "kind": "dtp_spread",
+      "bytes": 206723
+    },
+    {
+      "slot": 37,
+      "file": "m0037.jpg",
+      "kind": "dtp_spread",
+      "bytes": 309691
+    },
+    {
+      "slot": 38,
+      "file": "m0038.jpg",
+      "kind": "dtp_spread",
+      "bytes": 295910
+    },
+    {
+      "slot": 39,
+      "file": "m0039.jpg",
+      "kind": "dtp_spread",
+      "bytes": 263113
+    },
+    {
+      "slot": 40,
+      "file": "m0040.jpg",
+      "kind": "dtp_spread",
+      "bytes": 314546
+    },
+    {
+      "slot": 41,
+      "file": "m0041.jpg",
+      "kind": "dtp_spread",
+      "bytes": 333309
+    },
+    {
+      "slot": 42,
+      "file": "m0042.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293660
+    },
+    {
+      "slot": 43,
+      "file": "m0043.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230735
+    },
+    {
+      "slot": 44,
+      "file": "m0044.jpg",
+      "kind": "dtp_spread",
+      "bytes": 345659
+    },
+    {
+      "slot": 45,
+      "file": "m0045.jpg",
+      "kind": "dtp_spread",
+      "bytes": 264296
+    },
+    {
+      "slot": 46,
+      "file": "m0046.jpg",
+      "kind": "dtp_spread",
+      "bytes": 308191
+    },
+    {
+      "slot": 47,
+      "file": "m0047.jpg",
+      "kind": "dtp_spread",
+      "bytes": 301284
+    },
+    {
+      "slot": 48,
+      "file": "m0048.jpg",
+      "kind": "dtp_spread",
+      "bytes": 242137
+    },
+    {
+      "slot": 49,
+      "file": "m0049.jpg",
+      "kind": "dtp_spread",
+      "bytes": 265210
+    },
+    {
+      "slot": 50,
+      "file": "m0050.jpg",
+      "kind": "dtp_spread",
+      "bytes": 256945
+    },
+    {
+      "slot": 51,
+      "file": "m0051.jpg",
+      "kind": "dtp_spread",
+      "bytes": 224655
+    },
+    {
+      "slot": 52,
+      "file": "m0052.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311827
+    },
+    {
+      "slot": 53,
+      "file": "m0053.jpg",
+      "kind": "dtp_spread",
+      "bytes": 251762
+    },
+    {
+      "slot": 54,
+      "file": "m0054.jpg",
+      "kind": "dtp_spread",
+      "bytes": 243499
+    },
+    {
+      "slot": 55,
+      "file": "m0055.jpg",
+      "kind": "gif_flipbook",
+      "frames": 9,
+      "fps": 4.13,
+      "bytes": 210618
+    },
+    {
+      "slot": 56,
+      "file": "m0056.jpg",
+      "kind": "dtp_spread",
+      "bytes": 309311
+    },
+    {
+      "slot": 57,
+      "file": "m0057.jpg",
+      "kind": "dtp_spread",
+      "bytes": 240367
+    },
+    {
+      "slot": 58,
+      "file": "m0058.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239805
+    },
+    {
+      "slot": 59,
+      "file": "m0059.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299313
+    },
+    {
+      "slot": 60,
+      "file": "m0060.jpg",
+      "kind": "dtp_spread",
+      "bytes": 208375
+    },
+    {
+      "slot": 61,
+      "file": "m0061.jpg",
+      "kind": "dtp_spread",
+      "bytes": 265346
+    },
+    {
+      "slot": 62,
+      "file": "m0062.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286065
+    },
+    {
+      "slot": 63,
+      "file": "m0063.jpg",
+      "kind": "dtp_spread",
+      "bytes": 197237
+    },
+    {
+      "slot": 64,
+      "file": "m0064.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317067
+    },
+    {
+      "slot": 65,
+      "file": "m0065.jpg",
+      "kind": "dtp_spread",
+      "bytes": 361591
+    },
+    {
+      "slot": 66,
+      "file": "m0066.jpg",
+      "kind": "dtp_spread",
+      "bytes": 289829
+    },
+    {
+      "slot": 67,
+      "file": "m0067.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300100
+    },
+    {
+      "slot": 68,
+      "file": "m0068.jpg",
+      "kind": "dtp_spread",
+      "bytes": 241706
+    },
+    {
+      "slot": 69,
+      "file": "m0069.jpg",
+      "kind": "dtp_spread",
+      "bytes": 324435
+    },
+    {
+      "slot": 70,
+      "file": "m0070.jpg",
+      "kind": "dtp_spread",
+      "bytes": 268211
+    },
+    {
+      "slot": 71,
+      "file": "m0071.jpg",
+      "kind": "dtp_spread",
+      "bytes": 353572
+    },
+    {
+      "slot": 72,
+      "file": "m0072.jpg",
+      "kind": "dtp_spread",
+      "bytes": 353427
+    },
+    {
+      "slot": 73,
+      "file": "m0073.jpg",
+      "kind": "dtp_spread",
+      "bytes": 207431
+    },
+    {
+      "slot": 74,
+      "file": "m0074.jpg",
+      "kind": "dtp_spread",
+      "bytes": 304459
+    },
+    {
+      "slot": 75,
+      "file": "m0075.jpg",
+      "kind": "dtp_spread",
+      "bytes": 291235
+    },
+    {
+      "slot": 76,
+      "file": "m0076.jpg",
+      "kind": "dtp_spread",
+      "bytes": 294909
+    },
+    {
+      "slot": 77,
+      "file": "m0077.jpg",
+      "kind": "dtp_spread",
+      "bytes": 328845
+    },
+    {
+      "slot": 78,
+      "file": "m0078.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302925
+    },
+    {
+      "slot": 79,
+      "file": "m0079.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293913
+    },
+    {
+      "slot": 80,
+      "file": "m0080.jpg",
+      "kind": "dtp_spread",
+      "bytes": 291952
+    },
+    {
+      "slot": 81,
+      "file": "m0081.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281165
+    },
+    {
+      "slot": 82,
+      "file": "m0082.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287668
+    },
+    {
+      "slot": 83,
+      "file": "m0083.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 151337
+    },
+    {
+      "slot": 84,
+      "file": "m0084.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.0,
+      "bytes": 111340
+    },
+    {
+      "slot": 85,
+      "file": "m0085.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.44,
+      "bytes": 114653
+    },
+    {
+      "slot": 86,
+      "file": "m0086.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 144891
+    },
+    {
+      "slot": 87,
+      "file": "m0087.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 6.67,
+      "bytes": 215673
+    },
+    {
+      "slot": 88,
+      "file": "m0088.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 6.3,
+      "bytes": 102644
+    },
+    {
+      "slot": 89,
+      "file": "m0089.jpg",
+      "kind": "dtp_spread",
+      "bytes": 312491
+    },
+    {
+      "slot": 90,
+      "file": "m0090.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303185
+    },
+    {
+      "slot": 91,
+      "file": "m0091.jpg",
+      "kind": "dtp_spread",
+      "bytes": 186465
+    },
+    {
+      "slot": 92,
+      "file": "m0092.jpg",
+      "kind": "dtp_spread",
+      "bytes": 204609
+    },
+    {
+      "slot": 93,
+      "file": "m0093.jpg",
+      "kind": "dtp_spread",
+      "bytes": 199825
+    },
+    {
+      "slot": 94,
+      "file": "m0094.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231024
+    },
+    {
+      "slot": 95,
+      "file": "m0095.jpg",
+      "kind": "dtp_spread",
+      "bytes": 314342
+    },
+    {
+      "slot": 96,
+      "file": "m0096.jpg",
+      "kind": "dtp_spread",
+      "bytes": 324479
+    },
+    {
+      "slot": 97,
+      "file": "m0097.jpg",
+      "kind": "dtp_spread",
+      "bytes": 332074
+    },
+    {
+      "slot": 98,
+      "file": "m0098.jpg",
+      "kind": "dtp_spread",
+      "bytes": 257360
+    },
+    {
+      "slot": 99,
+      "file": "m0099.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282129
+    },
+    {
+      "slot": 100,
+      "file": "m0100.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282962
+    },
+    {
+      "slot": 101,
+      "file": "m0101.jpg",
+      "kind": "dtp_spread",
+      "bytes": 292147
+    },
+    {
+      "slot": 102,
+      "file": "m0102.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310248
+    },
+    {
+      "slot": 103,
+      "file": "m0103.jpg",
+      "kind": "dtp_spread",
+      "bytes": 298864
+    },
+    {
+      "slot": 104,
+      "file": "m0104.jpg",
+      "kind": "dtp_spread",
+      "bytes": 361364
+    },
+    {
+      "slot": 105,
+      "file": "m0105.jpg",
+      "kind": "dtp_spread",
+      "bytes": 262129
+    },
+    {
+      "slot": 106,
+      "file": "m0106.jpg",
+      "kind": "dtp_spread",
+      "bytes": 252870
+    },
+    {
+      "slot": 107,
+      "file": "m0107.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.0,
+      "bytes": 111340
+    },
+    {
+      "slot": 108,
+      "file": "m0108.jpg",
+      "kind": "dtp_spread",
+      "bytes": 354993
+    },
+    {
+      "slot": 109,
+      "file": "m0109.jpg",
+      "kind": "dtp_spread",
+      "bytes": 348028
+    },
+    {
+      "slot": 110,
+      "file": "m0110.jpg",
+      "kind": "dtp_spread",
+      "bytes": 339257
+    },
+    {
+      "slot": 111,
+      "file": "m0111.jpg",
+      "kind": "dtp_spread",
+      "bytes": 284004
+    },
+    {
+      "slot": 112,
+      "file": "m0112.jpg",
+      "kind": "dtp_spread",
+      "bytes": 296047
+    },
+    {
+      "slot": 113,
+      "file": "m0113.jpg",
+      "kind": "dtp_spread",
+      "bytes": 309263
+    },
+    {
+      "slot": 114,
+      "file": "m0114.jpg",
+      "kind": "dtp_spread",
+      "bytes": 290906
+    },
+    {
+      "slot": 115,
+      "file": "m0115.jpg",
+      "kind": "dtp_spread",
+      "bytes": 334736
+    },
+    {
+      "slot": 116,
+      "file": "m0116.jpg",
+      "kind": "dtp_spread",
+      "bytes": 150455
+    },
+    {
+      "slot": 117,
+      "file": "m0117.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254122
+    },
+    {
+      "slot": 118,
+      "file": "m0118.jpg",
+      "kind": "dtp_spread",
+      "bytes": 324183
+    },
+    {
+      "slot": 119,
+      "file": "m0119.jpg",
+      "kind": "dtp_spread",
+      "bytes": 267978
+    },
+    {
+      "slot": 120,
+      "file": "m0120.jpg",
+      "kind": "dtp_spread",
+      "bytes": 271740
+    },
+    {
+      "slot": 121,
+      "file": "m0121.jpg",
+      "kind": "dtp_spread",
+      "bytes": 241293
+    },
+    {
+      "slot": 122,
+      "file": "m0122.jpg",
+      "kind": "dtp_spread",
+      "bytes": 298655
+    },
+    {
+      "slot": 123,
+      "file": "m0123.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270743
+    },
+    {
+      "slot": 124,
+      "file": "m0124.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307943
+    },
+    {
+      "slot": 125,
+      "file": "m0125.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311024
+    },
+    {
+      "slot": 126,
+      "file": "m0126.jpg",
+      "kind": "dtp_spread",
+      "bytes": 263103
+    },
+    {
+      "slot": 127,
+      "file": "m0127.jpg",
+      "kind": "dtp_spread",
+      "bytes": 316382
+    },
+    {
+      "slot": 128,
+      "file": "m0128.jpg",
+      "kind": "dtp_spread",
+      "bytes": 259331
+    },
+    {
+      "slot": 129,
+      "file": "m0129.jpg",
+      "kind": "dtp_spread",
+      "bytes": 252690
+    },
+    {
+      "slot": 130,
+      "file": "m0130.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278756
+    },
+    {
+      "slot": 131,
+      "file": "m0131.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302468
+    },
+    {
+      "slot": 132,
+      "file": "m0132.jpg",
+      "kind": "dtp_spread",
+      "bytes": 244763
+    },
+    {
+      "slot": 133,
+      "file": "m0133.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286368
+    },
+    {
+      "slot": 134,
+      "file": "m0134.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303868
+    },
+    {
+      "slot": 135,
+      "file": "m0135.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214955
+    },
+    {
+      "slot": 136,
+      "file": "m0136.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230112
+    },
+    {
+      "slot": 137,
+      "file": "m0137.jpg",
+      "kind": "dtp_spread",
+      "bytes": 267256
+    },
+    {
+      "slot": 138,
+      "file": "m0138.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214855
+    },
+    {
+      "slot": 139,
+      "file": "m0139.jpg",
+      "kind": "dtp_spread",
+      "bytes": 274578
+    },
+    {
+      "slot": 140,
+      "file": "m0140.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285480
+    },
+    {
+      "slot": 141,
+      "file": "m0141.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311811
+    },
+    {
+      "slot": 142,
+      "file": "m0142.jpg",
+      "kind": "dtp_spread",
+      "bytes": 253446
+    },
+    {
+      "slot": 143,
+      "file": "m0143.jpg",
+      "kind": "dtp_spread",
+      "bytes": 273774
+    },
+    {
+      "slot": 144,
+      "file": "m0144.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278337
+    },
+    {
+      "slot": 145,
+      "file": "m0145.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270880
+    },
+    {
+      "slot": 146,
+      "file": "m0146.jpg",
+      "kind": "dtp_spread",
+      "bytes": 240415
+    },
+    {
+      "slot": 147,
+      "file": "m0147.jpg",
+      "kind": "dtp_spread",
+      "bytes": 263688
+    },
+    {
+      "slot": 148,
+      "file": "m0148.jpg",
+      "kind": "gif_flipbook",
+      "frames": 12,
+      "fps": 2.86,
+      "bytes": 335164
+    },
+    {
+      "slot": 149,
+      "file": "m0149.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293384
+    },
+    {
+      "slot": 150,
+      "file": "m0150.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287324
+    },
+    {
+      "slot": 151,
+      "file": "m0151.jpg",
+      "kind": "dtp_spread",
+      "bytes": 315256
+    },
+    {
+      "slot": 152,
+      "file": "m0152.jpg",
+      "kind": "dtp_spread",
+      "bytes": 199813
+    },
+    {
+      "slot": 153,
+      "file": "m0153.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317394
+    },
+    {
+      "slot": 154,
+      "file": "m0154.jpg",
+      "kind": "dtp_spread",
+      "bytes": 218187
+    },
+    {
+      "slot": 155,
+      "file": "m0155.jpg",
+      "kind": "dtp_spread",
+      "bytes": 246288
+    },
+    {
+      "slot": 156,
+      "file": "m0156.jpg",
+      "kind": "dtp_spread",
+      "bytes": 330152
+    },
+    {
+      "slot": 157,
+      "file": "m0157.jpg",
+      "kind": "dtp_spread",
+      "bytes": 354997
+    },
+    {
+      "slot": 158,
+      "file": "m0158.jpg",
+      "kind": "dtp_spread",
+      "bytes": 366939
+    },
+    {
+      "slot": 159,
+      "file": "m0159.jpg",
+      "kind": "dtp_spread",
+      "bytes": 227255
+    },
+    {
+      "slot": 160,
+      "file": "m0160.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 251998
+    },
+    {
+      "slot": 161,
+      "file": "m0161.jpg",
+      "kind": "dtp_spread",
+      "bytes": 342403
+    },
+    {
+      "slot": 162,
+      "file": "m0162.jpg",
+      "kind": "dtp_spread",
+      "bytes": 257885
+    },
+    {
+      "slot": 163,
+      "file": "m0163.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310859
+    },
+    {
+      "slot": 164,
+      "file": "m0164.jpg",
+      "kind": "dtp_spread",
+      "bytes": 319280
+    },
+    {
+      "slot": 165,
+      "file": "m0165.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297738
+    },
+    {
+      "slot": 166,
+      "file": "m0166.jpg",
+      "kind": "dtp_spread",
+      "bytes": 178416
+    },
+    {
+      "slot": 167,
+      "file": "m0167.jpg",
+      "kind": "dtp_spread",
+      "bytes": 246046
+    },
+    {
+      "slot": 168,
+      "file": "m0168.jpg",
+      "kind": "dtp_spread",
+      "bytes": 347252
+    },
+    {
+      "slot": 169,
+      "file": "m0169.jpg",
+      "kind": "dtp_spread",
+      "bytes": 197111
+    },
+    {
+      "slot": 170,
+      "file": "m0170.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 1.6,
+      "bytes": 437262
+    },
+    {
+      "slot": 171,
+      "file": "m0171.jpg",
+      "kind": "dtp_spread",
+      "bytes": 325426
+    },
+    {
+      "slot": 172,
+      "file": "m0172.jpg",
+      "kind": "dtp_spread",
+      "bytes": 232045
+    },
+    {
+      "slot": 173,
+      "file": "m0173.jpg",
+      "kind": "dtp_spread",
+      "bytes": 261039
+    },
+    {
+      "slot": 174,
+      "file": "m0174.jpg",
+      "kind": "dtp_spread",
+      "bytes": 260874
+    },
+    {
+      "slot": 175,
+      "file": "m0175.jpg",
+      "kind": "dtp_spread",
+      "bytes": 288949
+    },
+    {
+      "slot": 176,
+      "file": "m0176.jpg",
+      "kind": "dtp_spread",
+      "bytes": 237517
+    },
+    {
+      "slot": 177,
+      "file": "m0177.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285802
+    },
+    {
+      "slot": 178,
+      "file": "m0178.jpg",
+      "kind": "dtp_spread",
+      "bytes": 335363
+    },
+    {
+      "slot": 179,
+      "file": "m0179.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300043
+    },
+    {
+      "slot": 180,
+      "file": "m0180.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286729
+    },
+    {
+      "slot": 181,
+      "file": "m0181.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300478
+    },
+    {
+      "slot": 182,
+      "file": "m0182.jpg",
+      "kind": "dtp_spread",
+      "bytes": 288630
+    },
+    {
+      "slot": 183,
+      "file": "m0183.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249763
+    },
+    {
+      "slot": 184,
+      "file": "m0184.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239768
+    },
+    {
+      "slot": 185,
+      "file": "m0185.jpg",
+      "kind": "dtp_spread",
+      "bytes": 289530
+    },
+    {
+      "slot": 186,
+      "file": "m0186.jpg",
+      "kind": "dtp_spread",
+      "bytes": 319560
+    },
+    {
+      "slot": 187,
+      "file": "m0187.jpg",
+      "kind": "dtp_spread",
+      "bytes": 266863
+    },
+    {
+      "slot": 188,
+      "file": "m0188.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281223
+    },
+    {
+      "slot": 189,
+      "file": "m0189.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293172
+    },
+    {
+      "slot": 190,
+      "file": "m0190.jpg",
+      "kind": "dtp_spread",
+      "bytes": 319295
+    },
+    {
+      "slot": 191,
+      "file": "m0191.jpg",
+      "kind": "dtp_spread",
+      "bytes": 259023
+    },
+    {
+      "slot": 192,
+      "file": "m0192.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282779
+    },
+    {
+      "slot": 193,
+      "file": "m0193.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287246
+    },
+    {
+      "slot": 194,
+      "file": "m0194.jpg",
+      "kind": "dtp_spread",
+      "bytes": 280471
+    },
+    {
+      "slot": 195,
+      "file": "m0195.jpg",
+      "kind": "dtp_spread",
+      "bytes": 283672
+    },
+    {
+      "slot": 196,
+      "file": "m0196.jpg",
+      "kind": "dtp_spread",
+      "bytes": 277987
+    },
+    {
+      "slot": 197,
+      "file": "m0197.jpg",
+      "kind": "dtp_spread",
+      "bytes": 332105
+    },
+    {
+      "slot": 198,
+      "file": "m0198.jpg",
+      "kind": "dtp_spread",
+      "bytes": 229477
+    },
+    {
+      "slot": 199,
+      "file": "m0199.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.42,
+      "bytes": 220492
+    },
+    {
+      "slot": 200,
+      "file": "m0200.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278880
+    },
+    {
+      "slot": 201,
+      "file": "m0201.jpg",
+      "kind": "dtp_spread",
+      "bytes": 250436
+    },
+    {
+      "slot": 202,
+      "file": "m0202.jpg",
+      "kind": "dtp_spread",
+      "bytes": 167597
+    },
+    {
+      "slot": 203,
+      "file": "m0203.jpg",
+      "kind": "dtp_spread",
+      "bytes": 255933
+    },
+    {
+      "slot": 204,
+      "file": "m0204.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286834
+    },
+    {
+      "slot": 205,
+      "file": "m0205.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285371
+    },
+    {
+      "slot": 206,
+      "file": "m0206.jpg",
+      "kind": "dtp_spread",
+      "bytes": 318763
+    },
+    {
+      "slot": 207,
+      "file": "m0207.jpg",
+      "kind": "dtp_spread",
+      "bytes": 228455
+    },
+    {
+      "slot": 208,
+      "file": "m0208.jpg",
+      "kind": "gif_flipbook",
+      "frames": 10,
+      "fps": 1.11,
+      "bytes": 276444
+    },
+    {
+      "slot": 209,
+      "file": "m0209.jpg",
+      "kind": "dtp_spread",
+      "bytes": 273017
+    },
+    {
+      "slot": 210,
+      "file": "m0210.jpg",
+      "kind": "dtp_spread",
+      "bytes": 272200
+    },
+    {
+      "slot": 211,
+      "file": "m0211.jpg",
+      "kind": "dtp_spread",
+      "bytes": 262699
+    },
+    {
+      "slot": 212,
+      "file": "m0212.jpg",
+      "kind": "dtp_spread",
+      "bytes": 182969
+    },
+    {
+      "slot": 213,
+      "file": "m0213.jpg",
+      "kind": "dtp_spread",
+      "bytes": 162609
+    },
+    {
+      "slot": 214,
+      "file": "m0214.jpg",
+      "kind": "dtp_spread",
+      "bytes": 229454
+    },
+    {
+      "slot": 215,
+      "file": "m0215.jpg",
+      "kind": "dtp_spread",
+      "bytes": 269929
+    },
+    {
+      "slot": 216,
+      "file": "m0216.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281753
+    },
+    {
+      "slot": 217,
+      "file": "m0217.jpg",
+      "kind": "dtp_spread",
+      "bytes": 259097
+    },
+    {
+      "slot": 218,
+      "file": "m0218.jpg",
+      "kind": "dtp_spread",
+      "bytes": 301269
+    },
+    {
+      "slot": 219,
+      "file": "m0219.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311593
+    },
+    {
+      "slot": 220,
+      "file": "m0220.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248245
+    },
+    {
+      "slot": 221,
+      "file": "m0221.jpg",
+      "kind": "dtp_spread",
+      "bytes": 338375
+    },
+    {
+      "slot": 222,
+      "file": "m0222.jpg",
+      "kind": "dtp_spread",
+      "bytes": 142126
+    },
+    {
+      "slot": 223,
+      "file": "m0223.jpg",
+      "kind": "dtp_spread",
+      "bytes": 269676
+    },
+    {
+      "slot": 224,
+      "file": "m0224.jpg",
+      "kind": "dtp_spread",
+      "bytes": 308301
+    },
+    {
+      "slot": 225,
+      "file": "m0225.jpg",
+      "kind": "dtp_spread",
+      "bytes": 333577
+    },
+    {
+      "slot": 226,
+      "file": "m0226.jpg",
+      "kind": "dtp_spread",
+      "bytes": 333678
+    },
+    {
+      "slot": 227,
+      "file": "m0227.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299522
+    },
+    {
+      "slot": 228,
+      "file": "m0228.jpg",
+      "kind": "dtp_spread",
+      "bytes": 261914
+    },
+    {
+      "slot": 229,
+      "file": "m0229.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.17,
+      "bytes": 360328
+    },
+    {
+      "slot": 230,
+      "file": "m0230.jpg",
+      "kind": "dtp_spread",
+      "bytes": 306551
+    },
+    {
+      "slot": 231,
+      "file": "m0231.jpg",
+      "kind": "dtp_spread",
+      "bytes": 275614
+    },
+    {
+      "slot": 232,
+      "file": "m0232.jpg",
+      "kind": "dtp_spread",
+      "bytes": 189809
+    },
+    {
+      "slot": 233,
+      "file": "m0233.jpg",
+      "kind": "dtp_spread",
+      "bytes": 328969
+    },
+    {
+      "slot": 234,
+      "file": "m0234.jpg",
+      "kind": "dtp_spread",
+      "bytes": 351632
+    },
+    {
+      "slot": 235,
+      "file": "m0235.jpg",
+      "kind": "dtp_spread",
+      "bytes": 362736
+    },
+    {
+      "slot": 236,
+      "file": "m0236.jpg",
+      "kind": "dtp_spread",
+      "bytes": 211352
+    },
+    {
+      "slot": 237,
+      "file": "m0237.jpg",
+      "kind": "dtp_spread",
+      "bytes": 296899
+    },
+    {
+      "slot": 238,
+      "file": "m0238.jpg",
+      "kind": "dtp_spread",
+      "bytes": 265128
+    },
+    {
+      "slot": 239,
+      "file": "m0239.jpg",
+      "kind": "dtp_spread",
+      "bytes": 205102
+    },
+    {
+      "slot": 240,
+      "file": "m0240.jpg",
+      "kind": "dtp_spread",
+      "bytes": 284635
+    },
+    {
+      "slot": 241,
+      "file": "m0241.jpg",
+      "kind": "dtp_spread",
+      "bytes": 280423
+    },
+    {
+      "slot": 242,
+      "file": "m0242.jpg",
+      "kind": "dtp_spread",
+      "bytes": 223439
+    },
+    {
+      "slot": 243,
+      "file": "m0243.jpg",
+      "kind": "dtp_spread",
+      "bytes": 292950
+    },
+    {
+      "slot": 244,
+      "file": "m0244.jpg",
+      "kind": "dtp_spread",
+      "bytes": 209601
+    },
+    {
+      "slot": 245,
+      "file": "m0245.jpg",
+      "kind": "dtp_spread",
+      "bytes": 295303
+    },
+    {
+      "slot": 246,
+      "file": "m0246.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297757
+    },
+    {
+      "slot": 247,
+      "file": "m0247.jpg",
+      "kind": "dtp_spread",
+      "bytes": 202976
+    },
+    {
+      "slot": 248,
+      "file": "m0248.jpg",
+      "kind": "dtp_spread",
+      "bytes": 327678
+    },
+    {
+      "slot": 249,
+      "file": "m0249.jpg",
+      "kind": "dtp_spread",
+      "bytes": 335383
+    },
+    {
+      "slot": 250,
+      "file": "m0250.jpg",
+      "kind": "dtp_spread",
+      "bytes": 351944
+    },
+    {
+      "slot": 251,
+      "file": "m0251.jpg",
+      "kind": "dtp_spread",
+      "bytes": 339556
+    },
+    {
+      "slot": 252,
+      "file": "m0252.jpg",
+      "kind": "dtp_spread",
+      "bytes": 327770
+    },
+    {
+      "slot": 253,
+      "file": "m0253.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317581
+    },
+    {
+      "slot": 254,
+      "file": "m0254.jpg",
+      "kind": "dtp_spread",
+      "bytes": 328422
+    },
+    {
+      "slot": 255,
+      "file": "m0255.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299612
+    },
+    {
+      "slot": 256,
+      "file": "m0256.jpg",
+      "kind": "dtp_spread",
+      "bytes": 226709
+    },
+    {
+      "slot": 257,
+      "file": "m0257.jpg",
+      "kind": "dtp_spread",
+      "bytes": 152768
+    },
+    {
+      "slot": 258,
+      "file": "m0258.jpg",
+      "kind": "dtp_spread",
+      "bytes": 269170
+    },
+    {
+      "slot": 259,
+      "file": "m0259.jpg",
+      "kind": "dtp_spread",
+      "bytes": 298268
+    },
+    {
+      "slot": 260,
+      "file": "m0260.jpg",
+      "kind": "dtp_spread",
+      "bytes": 349410
+    },
+    {
+      "slot": 261,
+      "file": "m0261.jpg",
+      "kind": "dtp_spread",
+      "bytes": 224692
+    },
+    {
+      "slot": 262,
+      "file": "m0262.jpg",
+      "kind": "gif_flipbook",
+      "frames": 12,
+      "fps": 2.17,
+      "bytes": 239023
+    },
+    {
+      "slot": 263,
+      "file": "m0263.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310019
+    },
+    {
+      "slot": 264,
+      "file": "m0264.jpg",
+      "kind": "dtp_spread",
+      "bytes": 250816
+    },
+    {
+      "slot": 265,
+      "file": "m0265.jpg",
+      "kind": "dtp_spread",
+      "bytes": 262326
+    },
+    {
+      "slot": 266,
+      "file": "m0266.jpg",
+      "kind": "dtp_spread",
+      "bytes": 253692
+    },
+    {
+      "slot": 267,
+      "file": "m0267.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297546
+    },
+    {
+      "slot": 268,
+      "file": "m0268.jpg",
+      "kind": "dtp_spread",
+      "bytes": 241887
+    },
+    {
+      "slot": 269,
+      "file": "m0269.jpg",
+      "kind": "dtp_spread",
+      "bytes": 217653
+    },
+    {
+      "slot": 270,
+      "file": "m0270.jpg",
+      "kind": "dtp_spread",
+      "bytes": 272496
+    },
+    {
+      "slot": 271,
+      "file": "m0271.jpg",
+      "kind": "dtp_spread",
+      "bytes": 200010
+    },
+    {
+      "slot": 272,
+      "file": "m0272.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.17,
+      "bytes": 480970
+    },
+    {
+      "slot": 273,
+      "file": "m0273.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313878
+    },
+    {
+      "slot": 274,
+      "file": "m0274.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317056
+    },
+    {
+      "slot": 275,
+      "file": "m0275.jpg",
+      "kind": "dtp_spread",
+      "bytes": 251350
+    },
+    {
+      "slot": 276,
+      "file": "m0276.jpg",
+      "kind": "dtp_spread",
+      "bytes": 192950
+    },
+    {
+      "slot": 277,
+      "file": "m0277.jpg",
+      "kind": "dtp_spread",
+      "bytes": 274363
+    },
+    {
+      "slot": 278,
+      "file": "m0278.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311310
+    },
+    {
+      "slot": 279,
+      "file": "m0279.jpg",
+      "kind": "dtp_spread",
+      "bytes": 348052
+    },
+    {
+      "slot": 280,
+      "file": "m0280.jpg",
+      "kind": "dtp_spread",
+      "bytes": 290188
+    },
+    {
+      "slot": 281,
+      "file": "m0281.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248272
+    },
+    {
+      "slot": 282,
+      "file": "m0282.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.19,
+      "bytes": 534816
+    },
+    {
+      "slot": 283,
+      "file": "m0283.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303318
+    },
+    {
+      "slot": 284,
+      "file": "m0284.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281059
+    },
+    {
+      "slot": 285,
+      "file": "m0285.jpg",
+      "kind": "dtp_spread",
+      "bytes": 222018
+    },
+    {
+      "slot": 286,
+      "file": "m0286.jpg",
+      "kind": "dtp_spread",
+      "bytes": 264300
+    },
+    {
+      "slot": 287,
+      "file": "m0287.jpg",
+      "kind": "dtp_spread",
+      "bytes": 276457
+    },
+    {
+      "slot": 288,
+      "file": "m0288.jpg",
+      "kind": "dtp_spread",
+      "bytes": 197207
+    },
+    {
+      "slot": 289,
+      "file": "m0289.jpg",
+      "kind": "dtp_spread",
+      "bytes": 284517
+    },
+    {
+      "slot": 290,
+      "file": "m0290.jpg",
+      "kind": "dtp_spread",
+      "bytes": 312134
+    },
+    {
+      "slot": 291,
+      "file": "m0291.jpg",
+      "kind": "dtp_spread",
+      "bytes": 197196
+    },
+    {
+      "slot": 292,
+      "file": "m0292.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278941
+    },
+    {
+      "slot": 293,
+      "file": "m0293.jpg",
+      "kind": "dtp_spread",
+      "bytes": 262966
+    },
+    {
+      "slot": 294,
+      "file": "m0294.jpg",
+      "kind": "dtp_spread",
+      "bytes": 261528
+    },
+    {
+      "slot": 295,
+      "file": "m0295.jpg",
+      "kind": "dtp_spread",
+      "bytes": 245812
+    },
+    {
+      "slot": 296,
+      "file": "m0296.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231682
+    },
+    {
+      "slot": 297,
+      "file": "m0297.jpg",
+      "kind": "dtp_spread",
+      "bytes": 212374
+    },
+    {
+      "slot": 298,
+      "file": "m0298.jpg",
+      "kind": "dtp_spread",
+      "bytes": 295528
+    },
+    {
+      "slot": 299,
+      "file": "m0299.jpg",
+      "kind": "dtp_spread",
+      "bytes": 260388
+    },
+    {
+      "slot": 300,
+      "file": "m0300.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.0,
+      "bytes": 286678
+    },
+    {
+      "slot": 301,
+      "file": "m0301.jpg",
+      "kind": "gif_flipbook",
+      "frames": 4,
+      "fps": 2.0,
+      "bytes": 71109
+    },
+    {
+      "slot": 302,
+      "file": "m0302.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 242939
+    },
+    {
+      "slot": 303,
+      "file": "m0303.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 1.6,
+      "bytes": 299803
+    },
+    {
+      "slot": 304,
+      "file": "m0304.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 1.6,
+      "bytes": 197711
+    },
+    {
+      "slot": 305,
+      "file": "m0305.jpg",
+      "kind": "dtp_spread",
+      "bytes": 259481
+    },
+    {
+      "slot": 306,
+      "file": "m0306.jpg",
+      "kind": "dtp_spread",
+      "bytes": 294447
+    },
+    {
+      "slot": 307,
+      "file": "m0307.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287417
+    },
+    {
+      "slot": 308,
+      "file": "m0308.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254386
+    },
+    {
+      "slot": 309,
+      "file": "m0309.jpg",
+      "kind": "dtp_spread",
+      "bytes": 274488
+    },
+    {
+      "slot": 310,
+      "file": "m0310.jpg",
+      "kind": "dtp_spread",
+      "bytes": 193646
+    },
+    {
+      "slot": 311,
+      "file": "m0311.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286997
+    },
+    {
+      "slot": 312,
+      "file": "m0312.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285274
+    },
+    {
+      "slot": 313,
+      "file": "m0313.jpg",
+      "kind": "dtp_spread",
+      "bytes": 181217
+    },
+    {
+      "slot": 314,
+      "file": "m0314.jpg",
+      "kind": "dtp_spread",
+      "bytes": 255355
+    },
+    {
+      "slot": 315,
+      "file": "m0315.jpg",
+      "kind": "dtp_spread",
+      "bytes": 78820
+    },
+    {
+      "slot": 316,
+      "file": "m0316.jpg",
+      "kind": "dtp_spread",
+      "bytes": 223831
+    },
+    {
+      "slot": 317,
+      "file": "m0317.jpg",
+      "kind": "dtp_spread",
+      "bytes": 371582
+    },
+    {
+      "slot": 318,
+      "file": "m0318.jpg",
+      "kind": "dtp_spread",
+      "bytes": 263262
+    },
+    {
+      "slot": 319,
+      "file": "m0319.jpg",
+      "kind": "dtp_spread",
+      "bytes": 219957
+    },
+    {
+      "slot": 320,
+      "file": "m0320.jpg",
+      "kind": "dtp_spread",
+      "bytes": 257539
+    },
+    {
+      "slot": 321,
+      "file": "m0321.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307499
+    },
+    {
+      "slot": 322,
+      "file": "m0322.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249215
+    },
+    {
+      "slot": 323,
+      "file": "m0323.jpg",
+      "kind": "dtp_spread",
+      "bytes": 323344
+    },
+    {
+      "slot": 324,
+      "file": "m0324.jpg",
+      "kind": "dtp_spread",
+      "bytes": 329601
+    },
+    {
+      "slot": 325,
+      "file": "m0325.jpg",
+      "kind": "dtp_spread",
+      "bytes": 266579
+    },
+    {
+      "slot": 326,
+      "file": "m0326.jpg",
+      "kind": "gif_flipbook",
+      "frames": 12,
+      "fps": 4.55,
+      "bytes": 320756
+    },
+    {
+      "slot": 327,
+      "file": "m0327.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287787
+    },
+    {
+      "slot": 328,
+      "file": "m0328.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285680
+    },
+    {
+      "slot": 329,
+      "file": "m0329.jpg",
+      "kind": "dtp_spread",
+      "bytes": 245111
+    },
+    {
+      "slot": 330,
+      "file": "m0330.jpg",
+      "kind": "dtp_spread",
+      "bytes": 191711
+    },
+    {
+      "slot": 331,
+      "file": "m0331.jpg",
+      "kind": "dtp_spread",
+      "bytes": 183296
+    },
+    {
+      "slot": 332,
+      "file": "m0332.jpg",
+      "kind": "dtp_spread",
+      "bytes": 346757
+    },
+    {
+      "slot": 333,
+      "file": "m0333.jpg",
+      "kind": "dtp_spread",
+      "bytes": 272837
+    },
+    {
+      "slot": 334,
+      "file": "m0334.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221750
+    },
+    {
+      "slot": 335,
+      "file": "m0335.jpg",
+      "kind": "dtp_spread",
+      "bytes": 271912
+    },
+    {
+      "slot": 336,
+      "file": "m0336.jpg",
+      "kind": "dtp_spread",
+      "bytes": 330205
+    },
+    {
+      "slot": 337,
+      "file": "m0337.jpg",
+      "kind": "dtp_spread",
+      "bytes": 183318
+    },
+    {
+      "slot": 338,
+      "file": "m0338.jpg",
+      "kind": "dtp_spread",
+      "bytes": 301038
+    },
+    {
+      "slot": 339,
+      "file": "m0339.jpg",
+      "kind": "dtp_spread",
+      "bytes": 220982
+    },
+    {
+      "slot": 340,
+      "file": "m0340.jpg",
+      "kind": "dtp_spread",
+      "bytes": 283871
+    },
+    {
+      "slot": 341,
+      "file": "m0341.jpg",
+      "kind": "dtp_spread",
+      "bytes": 305569
+    },
+    {
+      "slot": 342,
+      "file": "m0342.jpg",
+      "kind": "dtp_spread",
+      "bytes": 283222
+    },
+    {
+      "slot": 343,
+      "file": "m0343.jpg",
+      "kind": "dtp_spread",
+      "bytes": 298764
+    },
+    {
+      "slot": 344,
+      "file": "m0344.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248646
+    },
+    {
+      "slot": 345,
+      "file": "m0345.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.78,
+      "bytes": 476543
+    },
+    {
+      "slot": 346,
+      "file": "m0346.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302606
+    },
+    {
+      "slot": 347,
+      "file": "m0347.jpg",
+      "kind": "dtp_spread",
+      "bytes": 236208
+    },
+    {
+      "slot": 348,
+      "file": "m0348.jpg",
+      "kind": "dtp_spread",
+      "bytes": 242608
+    },
+    {
+      "slot": 349,
+      "file": "m0349.jpg",
+      "kind": "dtp_spread",
+      "bytes": 188883
+    },
+    {
+      "slot": 350,
+      "file": "m0350.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311441
+    },
+    {
+      "slot": 351,
+      "file": "m0351.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270182
+    },
+    {
+      "slot": 352,
+      "file": "m0352.jpg",
+      "kind": "dtp_spread",
+      "bytes": 315223
+    },
+    {
+      "slot": 353,
+      "file": "m0353.jpg",
+      "kind": "dtp_spread",
+      "bytes": 268179
+    },
+    {
+      "slot": 354,
+      "file": "m0354.jpg",
+      "kind": "dtp_spread",
+      "bytes": 344552
+    },
+    {
+      "slot": 355,
+      "file": "m0355.jpg",
+      "kind": "dtp_spread",
+      "bytes": 176035
+    },
+    {
+      "slot": 356,
+      "file": "m0356.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.0,
+      "bytes": 357117
+    },
+    {
+      "slot": 357,
+      "file": "m0357.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297110
+    },
+    {
+      "slot": 358,
+      "file": "m0358.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221434
+    },
+    {
+      "slot": 359,
+      "file": "m0359.jpg",
+      "kind": "dtp_spread",
+      "bytes": 170919
+    },
+    {
+      "slot": 360,
+      "file": "m0360.jpg",
+      "kind": "dtp_spread",
+      "bytes": 188758
+    },
+    {
+      "slot": 361,
+      "file": "m0361.jpg",
+      "kind": "dtp_spread",
+      "bytes": 173367
+    },
+    {
+      "slot": 362,
+      "file": "m0362.jpg",
+      "kind": "dtp_spread",
+      "bytes": 256279
+    },
+    {
+      "slot": 363,
+      "file": "m0363.jpg",
+      "kind": "dtp_spread",
+      "bytes": 215219
+    },
+    {
+      "slot": 364,
+      "file": "m0364.jpg",
+      "kind": "dtp_spread",
+      "bytes": 217467
+    },
+    {
+      "slot": 365,
+      "file": "m0365.jpg",
+      "kind": "dtp_spread",
+      "bytes": 322675
+    },
+    {
+      "slot": 366,
+      "file": "m0366.jpg",
+      "kind": "dtp_spread",
+      "bytes": 279480
+    },
+    {
+      "slot": 367,
+      "file": "m0367.jpg",
+      "kind": "dtp_spread",
+      "bytes": 279904
+    },
+    {
+      "slot": 368,
+      "file": "m0368.jpg",
+      "kind": "dtp_spread",
+      "bytes": 243191
+    },
+    {
+      "slot": 369,
+      "file": "m0369.jpg",
+      "kind": "dtp_spread",
+      "bytes": 233455
+    },
+    {
+      "slot": 370,
+      "file": "m0370.jpg",
+      "kind": "gif_flipbook",
+      "frames": 12,
+      "fps": 5.56,
+      "bytes": 323896
+    },
+    {
+      "slot": 371,
+      "file": "m0371.jpg",
+      "kind": "dtp_spread",
+      "bytes": 319888
+    },
+    {
+      "slot": 372,
+      "file": "m0372.jpg",
+      "kind": "dtp_spread",
+      "bytes": 273226
+    },
+    {
+      "slot": 373,
+      "file": "m0373.jpg",
+      "kind": "dtp_spread",
+      "bytes": 237221
+    },
+    {
+      "slot": 374,
+      "file": "m0374.jpg",
+      "kind": "dtp_spread",
+      "bytes": 256562
+    },
+    {
+      "slot": 375,
+      "file": "m0375.jpg",
+      "kind": "dtp_spread",
+      "bytes": 274086
+    },
+    {
+      "slot": 376,
+      "file": "m0376.jpg",
+      "kind": "dtp_spread",
+      "bytes": 195233
+    },
+    {
+      "slot": 377,
+      "file": "m0377.jpg",
+      "kind": "dtp_spread",
+      "bytes": 252602
+    },
+    {
+      "slot": 378,
+      "file": "m0378.jpg",
+      "kind": "dtp_spread",
+      "bytes": 240619
+    },
+    {
+      "slot": 379,
+      "file": "m0379.jpg",
+      "kind": "dtp_spread",
+      "bytes": 341487
+    },
+    {
+      "slot": 380,
+      "file": "m0380.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302535
+    },
+    {
+      "slot": 381,
+      "file": "m0381.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.64,
+      "bytes": 536614
+    },
+    {
+      "slot": 382,
+      "file": "m0382.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299712
+    },
+    {
+      "slot": 383,
+      "file": "m0383.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285429
+    },
+    {
+      "slot": 384,
+      "file": "m0384.jpg",
+      "kind": "dtp_spread",
+      "bytes": 226370
+    },
+    {
+      "slot": 385,
+      "file": "m0385.jpg",
+      "kind": "dtp_spread",
+      "bytes": 242166
+    },
+    {
+      "slot": 386,
+      "file": "m0386.jpg",
+      "kind": "dtp_spread",
+      "bytes": 162494
+    },
+    {
+      "slot": 387,
+      "file": "m0387.jpg",
+      "kind": "dtp_spread",
+      "bytes": 294858
+    },
+    {
+      "slot": 388,
+      "file": "m0388.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285976
+    },
+    {
+      "slot": 389,
+      "file": "m0389.jpg",
+      "kind": "dtp_spread",
+      "bytes": 295275
+    },
+    {
+      "slot": 390,
+      "file": "m0390.jpg",
+      "kind": "dtp_spread",
+      "bytes": 274566
+    },
+    {
+      "slot": 391,
+      "file": "m0391.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297601
+    },
+    {
+      "slot": 392,
+      "file": "m0392.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311157
+    },
+    {
+      "slot": 393,
+      "file": "m0393.jpg",
+      "kind": "dtp_spread",
+      "bytes": 173471
+    },
+    {
+      "slot": 394,
+      "file": "m0394.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.31,
+      "bytes": 426783
+    },
+    {
+      "slot": 395,
+      "file": "m0395.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317818
+    },
+    {
+      "slot": 396,
+      "file": "m0396.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254647
+    },
+    {
+      "slot": 397,
+      "file": "m0397.jpg",
+      "kind": "dtp_spread",
+      "bytes": 283795
+    },
+    {
+      "slot": 398,
+      "file": "m0398.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230095
+    },
+    {
+      "slot": 399,
+      "file": "m0399.jpg",
+      "kind": "dtp_spread",
+      "bytes": 192177
+    },
+    {
+      "slot": 400,
+      "file": "m0400.jpg",
+      "kind": "dtp_spread",
+      "bytes": 305603
+    },
+    {
+      "slot": 401,
+      "file": "m0401.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278100
+    },
+    {
+      "slot": 402,
+      "file": "m0402.jpg",
+      "kind": "dtp_spread",
+      "bytes": 334104
+    },
+    {
+      "slot": 403,
+      "file": "m0403.jpg",
+      "kind": "dtp_spread",
+      "bytes": 140967
+    },
+    {
+      "slot": 404,
+      "file": "m0404.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 6.25,
+      "bytes": 356056
+    },
+    {
+      "slot": 405,
+      "file": "m0405.jpg",
+      "kind": "dtp_spread",
+      "bytes": 330962
+    },
+    {
+      "slot": 406,
+      "file": "m0406.jpg",
+      "kind": "dtp_spread",
+      "bytes": 240301
+    },
+    {
+      "slot": 407,
+      "file": "m0407.jpg",
+      "kind": "dtp_spread",
+      "bytes": 272750
+    },
+    {
+      "slot": 408,
+      "file": "m0408.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282772
+    },
+    {
+      "slot": 409,
+      "file": "m0409.jpg",
+      "kind": "dtp_spread",
+      "bytes": 325955
+    },
+    {
+      "slot": 410,
+      "file": "m0410.jpg",
+      "kind": "dtp_spread",
+      "bytes": 290256
+    },
+    {
+      "slot": 411,
+      "file": "m0411.jpg",
+      "kind": "dtp_spread",
+      "bytes": 301247
+    },
+    {
+      "slot": 412,
+      "file": "m0412.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.86,
+      "bytes": 535443
+    },
+    {
+      "slot": 413,
+      "file": "m0413.jpg",
+      "kind": "dtp_spread",
+      "bytes": 336021
+    },
+    {
+      "slot": 414,
+      "file": "m0414.jpg",
+      "kind": "dtp_spread",
+      "bytes": 232154
+    },
+    {
+      "slot": 415,
+      "file": "m0415.jpg",
+      "kind": "dtp_spread",
+      "bytes": 195734
+    },
+    {
+      "slot": 416,
+      "file": "m0416.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313027
+    },
+    {
+      "slot": 417,
+      "file": "m0417.jpg",
+      "kind": "dtp_spread",
+      "bytes": 244570
+    },
+    {
+      "slot": 418,
+      "file": "m0418.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254649
+    },
+    {
+      "slot": 419,
+      "file": "m0419.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248177
+    },
+    {
+      "slot": 420,
+      "file": "m0420.jpg",
+      "kind": "dtp_spread",
+      "bytes": 222492
+    },
+    {
+      "slot": 421,
+      "file": "m0421.jpg",
+      "kind": "dtp_spread",
+      "bytes": 233507
+    },
+    {
+      "slot": 422,
+      "file": "m0422.jpg",
+      "kind": "dtp_spread",
+      "bytes": 309766
+    },
+    {
+      "slot": 423,
+      "file": "m0423.jpg",
+      "kind": "dtp_spread",
+      "bytes": 162533
+    },
+    {
+      "slot": 424,
+      "file": "m0424.jpg",
+      "kind": "dtp_spread",
+      "bytes": 336030
+    },
+    {
+      "slot": 425,
+      "file": "m0425.jpg",
+      "kind": "dtp_spread",
+      "bytes": 279557
+    },
+    {
+      "slot": 426,
+      "file": "m0426.jpg",
+      "kind": "dtp_spread",
+      "bytes": 204807
+    },
+    {
+      "slot": 427,
+      "file": "m0427.jpg",
+      "kind": "dtp_spread",
+      "bytes": 78124
+    },
+    {
+      "slot": 428,
+      "file": "m0428.jpg",
+      "kind": "dtp_spread",
+      "bytes": 224609
+    },
+    {
+      "slot": 429,
+      "file": "m0429.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 281400
+    },
+    {
+      "slot": 430,
+      "file": "m0430.jpg",
+      "kind": "dtp_spread",
+      "bytes": 312973
+    },
+    {
+      "slot": 431,
+      "file": "m0431.jpg",
+      "kind": "dtp_spread",
+      "bytes": 205934
+    },
+    {
+      "slot": 432,
+      "file": "m0432.jpg",
+      "kind": "dtp_spread",
+      "bytes": 218737
+    },
+    {
+      "slot": 433,
+      "file": "m0433.jpg",
+      "kind": "dtp_spread",
+      "bytes": 183906
+    },
+    {
+      "slot": 434,
+      "file": "m0434.jpg",
+      "kind": "dtp_spread",
+      "bytes": 181219
+    },
+    {
+      "slot": 435,
+      "file": "m0435.jpg",
+      "kind": "dtp_spread",
+      "bytes": 318591
+    },
+    {
+      "slot": 436,
+      "file": "m0436.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286135
+    },
+    {
+      "slot": 437,
+      "file": "m0437.jpg",
+      "kind": "dtp_spread",
+      "bytes": 262077
+    },
+    {
+      "slot": 438,
+      "file": "m0438.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248557
+    },
+    {
+      "slot": 439,
+      "file": "m0439.jpg",
+      "kind": "dtp_spread",
+      "bytes": 209955
+    },
+    {
+      "slot": 440,
+      "file": "m0440.jpg",
+      "kind": "dtp_spread",
+      "bytes": 338609
+    },
+    {
+      "slot": 441,
+      "file": "m0441.jpg",
+      "kind": "dtp_spread",
+      "bytes": 236838
+    },
+    {
+      "slot": 442,
+      "file": "m0442.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254489
+    },
+    {
+      "slot": 443,
+      "file": "m0443.jpg",
+      "kind": "dtp_spread",
+      "bytes": 223881
+    },
+    {
+      "slot": 444,
+      "file": "m0444.jpg",
+      "kind": "dtp_spread",
+      "bytes": 237275
+    },
+    {
+      "slot": 445,
+      "file": "m0445.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297888
+    },
+    {
+      "slot": 446,
+      "file": "m0446.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249648
+    },
+    {
+      "slot": 447,
+      "file": "m0447.jpg",
+      "kind": "dtp_spread",
+      "bytes": 323034
+    },
+    {
+      "slot": 448,
+      "file": "m0448.jpg",
+      "kind": "dtp_spread",
+      "bytes": 326963
+    },
+    {
+      "slot": 449,
+      "file": "m0449.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 351101
+    },
+    {
+      "slot": 450,
+      "file": "m0450.jpg",
+      "kind": "dtp_spread",
+      "bytes": 336682
+    },
+    {
+      "slot": 451,
+      "file": "m0451.jpg",
+      "kind": "dtp_spread",
+      "bytes": 264035
+    },
+    {
+      "slot": 452,
+      "file": "m0452.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282714
+    },
+    {
+      "slot": 453,
+      "file": "m0453.jpg",
+      "kind": "dtp_spread",
+      "bytes": 229426
+    },
+    {
+      "slot": 454,
+      "file": "m0454.jpg",
+      "kind": "dtp_spread",
+      "bytes": 251341
+    },
+    {
+      "slot": 455,
+      "file": "m0455.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270271
+    },
+    {
+      "slot": 456,
+      "file": "m0456.jpg",
+      "kind": "dtp_spread",
+      "bytes": 321591
+    },
+    {
+      "slot": 457,
+      "file": "m0457.jpg",
+      "kind": "dtp_spread",
+      "bytes": 151612
+    },
+    {
+      "slot": 458,
+      "file": "m0458.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.81,
+      "bytes": 291361
+    },
+    {
+      "slot": 459,
+      "file": "m0459.jpg",
+      "kind": "dtp_spread",
+      "bytes": 304557
+    },
+    {
+      "slot": 460,
+      "file": "m0460.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302670
+    },
+    {
+      "slot": 461,
+      "file": "m0461.jpg",
+      "kind": "dtp_spread",
+      "bytes": 334779
+    },
+    {
+      "slot": 462,
+      "file": "m0462.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286169
+    },
+    {
+      "slot": 463,
+      "file": "m0463.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248366
+    },
+    {
+      "slot": 464,
+      "file": "m0464.jpg",
+      "kind": "dtp_spread",
+      "bytes": 233704
+    },
+    {
+      "slot": 465,
+      "file": "m0465.jpg",
+      "kind": "dtp_spread",
+      "bytes": 232598
+    },
+    {
+      "slot": 466,
+      "file": "m0466.jpg",
+      "kind": "dtp_spread",
+      "bytes": 250994
+    },
+    {
+      "slot": 467,
+      "file": "m0467.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310474
+    },
+    {
+      "slot": 468,
+      "file": "m0468.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.0,
+      "bytes": 406912
+    },
+    {
+      "slot": 469,
+      "file": "m0469.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317958
+    },
+    {
+      "slot": 470,
+      "file": "m0470.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282794
+    },
+    {
+      "slot": 471,
+      "file": "m0471.jpg",
+      "kind": "dtp_spread",
+      "bytes": 257152
+    },
+    {
+      "slot": 472,
+      "file": "m0472.jpg",
+      "kind": "dtp_spread",
+      "bytes": 244024
+    },
+    {
+      "slot": 473,
+      "file": "m0473.jpg",
+      "kind": "dtp_spread",
+      "bytes": 328282
+    },
+    {
+      "slot": 474,
+      "file": "m0474.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239772
+    },
+    {
+      "slot": 475,
+      "file": "m0475.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249144
+    },
+    {
+      "slot": 476,
+      "file": "m0476.jpg",
+      "kind": "dtp_spread",
+      "bytes": 276125
+    },
+    {
+      "slot": 477,
+      "file": "m0477.jpg",
+      "kind": "dtp_spread",
+      "bytes": 326604
+    },
+    {
+      "slot": 478,
+      "file": "m0478.jpg",
+      "kind": "dtp_spread",
+      "bytes": 115527
+    },
+    {
+      "slot": 479,
+      "file": "m0479.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 279226
+    },
+    {
+      "slot": 480,
+      "file": "m0480.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 248532
+    },
+    {
+      "slot": 481,
+      "file": "m0481.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 445472
+    },
+    {
+      "slot": 482,
+      "file": "m0482.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 422836
+    },
+    {
+      "slot": 483,
+      "file": "m0483.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 434836
+    },
+    {
+      "slot": 484,
+      "file": "m0484.jpg",
+      "kind": "dtp_spread",
+      "bytes": 335523
+    },
+    {
+      "slot": 485,
+      "file": "m0485.jpg",
+      "kind": "dtp_spread",
+      "bytes": 297017
+    },
+    {
+      "slot": 486,
+      "file": "m0486.jpg",
+      "kind": "dtp_spread",
+      "bytes": 271498
+    },
+    {
+      "slot": 487,
+      "file": "m0487.jpg",
+      "kind": "dtp_spread",
+      "bytes": 309695
+    },
+    {
+      "slot": 488,
+      "file": "m0488.jpg",
+      "kind": "dtp_spread",
+      "bytes": 191202
+    },
+    {
+      "slot": 489,
+      "file": "m0489.jpg",
+      "kind": "dtp_spread",
+      "bytes": 224534
+    },
+    {
+      "slot": 490,
+      "file": "m0490.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214823
+    },
+    {
+      "slot": 491,
+      "file": "m0491.jpg",
+      "kind": "dtp_spread",
+      "bytes": 316572
+    },
+    {
+      "slot": 492,
+      "file": "m0492.jpg",
+      "kind": "dtp_spread",
+      "bytes": 216087
+    },
+    {
+      "slot": 493,
+      "file": "m0493.jpg",
+      "kind": "dtp_spread",
+      "bytes": 315663
+    },
+    {
+      "slot": 494,
+      "file": "m0494.jpg",
+      "kind": "dtp_spread",
+      "bytes": 181478
+    },
+    {
+      "slot": 495,
+      "file": "m0495.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 389444
+    },
+    {
+      "slot": 496,
+      "file": "m0496.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.66,
+      "bytes": 324610
+    },
+    {
+      "slot": 497,
+      "file": "m0497.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.66,
+      "bytes": 188735
+    },
+    {
+      "slot": 498,
+      "file": "m0498.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.67,
+      "bytes": 228591
+    },
+    {
+      "slot": 499,
+      "file": "m0499.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.66,
+      "bytes": 165346
+    },
+    {
+      "slot": 500,
+      "file": "m0500.jpg",
+      "kind": "dtp_spread",
+      "bytes": 340152
+    },
+    {
+      "slot": 501,
+      "file": "m0501.jpg",
+      "kind": "dtp_spread",
+      "bytes": 235403
+    },
+    {
+      "slot": 502,
+      "file": "m0502.jpg",
+      "kind": "dtp_spread",
+      "bytes": 273438
+    },
+    {
+      "slot": 503,
+      "file": "m0503.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214128
+    },
+    {
+      "slot": 504,
+      "file": "m0504.jpg",
+      "kind": "dtp_spread",
+      "bytes": 288847
+    },
+    {
+      "slot": 505,
+      "file": "m0505.jpg",
+      "kind": "dtp_spread",
+      "bytes": 335605
+    },
+    {
+      "slot": 506,
+      "file": "m0506.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270391
+    },
+    {
+      "slot": 507,
+      "file": "m0507.jpg",
+      "kind": "dtp_spread",
+      "bytes": 250624
+    },
+    {
+      "slot": 508,
+      "file": "m0508.jpg",
+      "kind": "dtp_spread",
+      "bytes": 224807
+    },
+    {
+      "slot": 509,
+      "file": "m0509.jpg",
+      "kind": "dtp_spread",
+      "bytes": 320644
+    },
+    {
+      "slot": 510,
+      "file": "m0510.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.2,
+      "bytes": 449435
+    },
+    {
+      "slot": 511,
+      "file": "m0511.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.2,
+      "bytes": 454025
+    },
+    {
+      "slot": 512,
+      "file": "m0512.jpg",
+      "kind": "dtp_spread",
+      "bytes": 308856
+    },
+    {
+      "slot": 513,
+      "file": "m0513.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270145
+    },
+    {
+      "slot": 514,
+      "file": "m0514.jpg",
+      "kind": "dtp_spread",
+      "bytes": 251305
+    },
+    {
+      "slot": 515,
+      "file": "m0515.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239577
+    },
+    {
+      "slot": 516,
+      "file": "m0516.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231443
+    },
+    {
+      "slot": 517,
+      "file": "m0517.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230107
+    },
+    {
+      "slot": 518,
+      "file": "m0518.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270405
+    },
+    {
+      "slot": 519,
+      "file": "m0519.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248924
+    },
+    {
+      "slot": 520,
+      "file": "m0520.jpg",
+      "kind": "dtp_spread",
+      "bytes": 252781
+    },
+    {
+      "slot": 521,
+      "file": "m0521.jpg",
+      "kind": "dtp_spread",
+      "bytes": 268181
+    },
+    {
+      "slot": 522,
+      "file": "m0522.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313163
+    },
+    {
+      "slot": 523,
+      "file": "m0523.jpg",
+      "kind": "dtp_spread",
+      "bytes": 329404
+    },
+    {
+      "slot": 524,
+      "file": "m0524.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281922
+    },
+    {
+      "slot": 525,
+      "file": "m0525.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 611457
+    },
+    {
+      "slot": 526,
+      "file": "m0526.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 603675
+    },
+    {
+      "slot": 527,
+      "file": "m0527.jpg",
+      "kind": "dtp_spread",
+      "bytes": 320477
+    },
+    {
+      "slot": 528,
+      "file": "m0528.jpg",
+      "kind": "dtp_spread",
+      "bytes": 304817
+    },
+    {
+      "slot": 529,
+      "file": "m0529.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249249
+    },
+    {
+      "slot": 530,
+      "file": "m0530.jpg",
+      "kind": "dtp_spread",
+      "bytes": 208368
+    },
+    {
+      "slot": 531,
+      "file": "m0531.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221113
+    },
+    {
+      "slot": 532,
+      "file": "m0532.jpg",
+      "kind": "dtp_spread",
+      "bytes": 279556
+    },
+    {
+      "slot": 533,
+      "file": "m0533.jpg",
+      "kind": "dtp_spread",
+      "bytes": 178856
+    },
+    {
+      "slot": 534,
+      "file": "m0534.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278860
+    },
+    {
+      "slot": 535,
+      "file": "m0535.jpg",
+      "kind": "dtp_spread",
+      "bytes": 270702
+    },
+    {
+      "slot": 536,
+      "file": "m0536.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303869
+    },
+    {
+      "slot": 537,
+      "file": "m0537.jpg",
+      "kind": "dtp_spread",
+      "bytes": 291917
+    },
+    {
+      "slot": 538,
+      "file": "m0538.jpg",
+      "kind": "dtp_spread",
+      "bytes": 331615
+    },
+    {
+      "slot": 539,
+      "file": "m0539.jpg",
+      "kind": "dtp_spread",
+      "bytes": 322322
+    },
+    {
+      "slot": 540,
+      "file": "m0540.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 704907
+    },
+    {
+      "slot": 541,
+      "file": "m0541.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 6.67,
+      "bytes": 638992
+    },
+    {
+      "slot": 542,
+      "file": "m0542.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 736574
+    },
+    {
+      "slot": 543,
+      "file": "m0543.jpg",
+      "kind": "dtp_spread",
+      "bytes": 323492
+    },
+    {
+      "slot": 544,
+      "file": "m0544.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249033
+    },
+    {
+      "slot": 545,
+      "file": "m0545.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221412
+    },
+    {
+      "slot": 546,
+      "file": "m0546.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287641
+    },
+    {
+      "slot": 547,
+      "file": "m0547.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285599
+    },
+    {
+      "slot": 548,
+      "file": "m0548.jpg",
+      "kind": "dtp_spread",
+      "bytes": 290052
+    },
+    {
+      "slot": 549,
+      "file": "m0549.jpg",
+      "kind": "dtp_spread",
+      "bytes": 318829
+    },
+    {
+      "slot": 550,
+      "file": "m0550.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239911
+    },
+    {
+      "slot": 551,
+      "file": "m0551.jpg",
+      "kind": "dtp_spread",
+      "bytes": 243579
+    },
+    {
+      "slot": 552,
+      "file": "m0552.jpg",
+      "kind": "dtp_spread",
+      "bytes": 284196
+    },
+    {
+      "slot": 553,
+      "file": "m0553.jpg",
+      "kind": "dtp_spread",
+      "bytes": 214930
+    },
+    {
+      "slot": 554,
+      "file": "m0554.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.64,
+      "bytes": 451316
+    },
+    {
+      "slot": 555,
+      "file": "m0555.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293021
+    },
+    {
+      "slot": 556,
+      "file": "m0556.jpg",
+      "kind": "dtp_spread",
+      "bytes": 284720
+    },
+    {
+      "slot": 557,
+      "file": "m0557.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293506
+    },
+    {
+      "slot": 558,
+      "file": "m0558.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254598
+    },
+    {
+      "slot": 559,
+      "file": "m0559.jpg",
+      "kind": "dtp_spread",
+      "bytes": 202266
+    },
+    {
+      "slot": 560,
+      "file": "m0560.jpg",
+      "kind": "dtp_spread",
+      "bytes": 247889
+    },
+    {
+      "slot": 561,
+      "file": "m0561.jpg",
+      "kind": "dtp_spread",
+      "bytes": 346194
+    },
+    {
+      "slot": 562,
+      "file": "m0562.jpg",
+      "kind": "dtp_spread",
+      "bytes": 269768
+    },
+    {
+      "slot": 563,
+      "file": "m0563.jpg",
+      "kind": "dtp_spread",
+      "bytes": 238590
+    },
+    {
+      "slot": 564,
+      "file": "m0564.jpg",
+      "kind": "dtp_spread",
+      "bytes": 319962
+    },
+    {
+      "slot": 565,
+      "file": "m0565.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 396009
+    },
+    {
+      "slot": 566,
+      "file": "m0566.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 602813
+    },
+    {
+      "slot": 567,
+      "file": "m0567.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.0,
+      "bytes": 534931
+    },
+    {
+      "slot": 568,
+      "file": "m0568.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.0,
+      "bytes": 496200
+    },
+    {
+      "slot": 569,
+      "file": "m0569.jpg",
+      "kind": "dtp_spread",
+      "bytes": 357242
+    },
+    {
+      "slot": 570,
+      "file": "m0570.jpg",
+      "kind": "dtp_spread",
+      "bytes": 316454
+    },
+    {
+      "slot": 571,
+      "file": "m0571.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300204
+    },
+    {
+      "slot": 572,
+      "file": "m0572.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285556
+    },
+    {
+      "slot": 573,
+      "file": "m0573.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248282
+    },
+    {
+      "slot": 574,
+      "file": "m0574.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307477
+    },
+    {
+      "slot": 575,
+      "file": "m0575.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285323
+    },
+    {
+      "slot": 576,
+      "file": "m0576.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302102
+    },
+    {
+      "slot": 577,
+      "file": "m0577.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221416
+    },
+    {
+      "slot": 578,
+      "file": "m0578.jpg",
+      "kind": "dtp_spread",
+      "bytes": 195853
+    },
+    {
+      "slot": 579,
+      "file": "m0579.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254181
+    },
+    {
+      "slot": 580,
+      "file": "m0580.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313806
+    },
+    {
+      "slot": 581,
+      "file": "m0581.jpg",
+      "kind": "dtp_spread",
+      "bytes": 321270
+    },
+    {
+      "slot": 582,
+      "file": "m0582.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 704723
+    },
+    {
+      "slot": 583,
+      "file": "m0583.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300948
+    },
+    {
+      "slot": 584,
+      "file": "m0584.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302965
+    },
+    {
+      "slot": 585,
+      "file": "m0585.jpg",
+      "kind": "dtp_spread",
+      "bytes": 256328
+    },
+    {
+      "slot": 586,
+      "file": "m0586.jpg",
+      "kind": "dtp_spread",
+      "bytes": 245924
+    },
+    {
+      "slot": 587,
+      "file": "m0587.jpg",
+      "kind": "dtp_spread",
+      "bytes": 181496
+    },
+    {
+      "slot": 588,
+      "file": "m0588.jpg",
+      "kind": "dtp_spread",
+      "bytes": 386356
+    },
+    {
+      "slot": 589,
+      "file": "m0589.jpg",
+      "kind": "dtp_spread",
+      "bytes": 340109
+    },
+    {
+      "slot": 590,
+      "file": "m0590.jpg",
+      "kind": "dtp_spread",
+      "bytes": 367851
+    },
+    {
+      "slot": 591,
+      "file": "m0591.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313404
+    },
+    {
+      "slot": 592,
+      "file": "m0592.jpg",
+      "kind": "dtp_spread",
+      "bytes": 244737
+    },
+    {
+      "slot": 593,
+      "file": "m0593.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 12.5,
+      "bytes": 303584
+    },
+    {
+      "slot": 594,
+      "file": "m0594.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 12.5,
+      "bytes": 313719
+    },
+    {
+      "slot": 595,
+      "file": "m0595.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.0,
+      "bytes": 279431
+    },
+    {
+      "slot": 596,
+      "file": "m0596.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 8.0,
+      "bytes": 365644
+    },
+    {
+      "slot": 597,
+      "file": "m0597.jpg",
+      "kind": "dtp_spread",
+      "bytes": 320053
+    },
+    {
+      "slot": 598,
+      "file": "m0598.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300529
+    },
+    {
+      "slot": 599,
+      "file": "m0599.jpg",
+      "kind": "dtp_spread",
+      "bytes": 255378
+    },
+    {
+      "slot": 600,
+      "file": "m0600.jpg",
+      "kind": "dtp_spread",
+      "bytes": 218666
+    },
+    {
+      "slot": 601,
+      "file": "m0601.jpg",
+      "kind": "dtp_spread",
+      "bytes": 306591
+    },
+    {
+      "slot": 602,
+      "file": "m0602.jpg",
+      "kind": "dtp_spread",
+      "bytes": 165860
+    },
+    {
+      "slot": 603,
+      "file": "m0603.jpg",
+      "kind": "dtp_spread",
+      "bytes": 205681
+    },
+    {
+      "slot": 604,
+      "file": "m0604.jpg",
+      "kind": "dtp_spread",
+      "bytes": 272428
+    },
+    {
+      "slot": 605,
+      "file": "m0605.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303964
+    },
+    {
+      "slot": 606,
+      "file": "m0606.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230900
+    },
+    {
+      "slot": 607,
+      "file": "m0607.jpg",
+      "kind": "dtp_spread",
+      "bytes": 296728
+    },
+    {
+      "slot": 608,
+      "file": "m0608.jpg",
+      "kind": "dtp_spread",
+      "bytes": 233038
+    },
+    {
+      "slot": 609,
+      "file": "m0609.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.2,
+      "bytes": 441844
+    },
+    {
+      "slot": 610,
+      "file": "m0610.jpg",
+      "kind": "dtp_spread",
+      "bytes": 311336
+    },
+    {
+      "slot": 611,
+      "file": "m0611.jpg",
+      "kind": "dtp_spread",
+      "bytes": 289890
+    },
+    {
+      "slot": 612,
+      "file": "m0612.jpg",
+      "kind": "dtp_spread",
+      "bytes": 222534
+    },
+    {
+      "slot": 613,
+      "file": "m0613.jpg",
+      "kind": "dtp_spread",
+      "bytes": 333397
+    },
+    {
+      "slot": 614,
+      "file": "m0614.jpg",
+      "kind": "dtp_spread",
+      "bytes": 351348
+    },
+    {
+      "slot": 615,
+      "file": "m0615.jpg",
+      "kind": "dtp_spread",
+      "bytes": 344194
+    },
+    {
+      "slot": 616,
+      "file": "m0616.jpg",
+      "kind": "dtp_spread",
+      "bytes": 290189
+    },
+    {
+      "slot": 617,
+      "file": "m0617.jpg",
+      "kind": "dtp_spread",
+      "bytes": 251568
+    },
+    {
+      "slot": 618,
+      "file": "m0618.jpg",
+      "kind": "dtp_spread",
+      "bytes": 215322
+    },
+    {
+      "slot": 619,
+      "file": "m0619.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 1.6,
+      "bytes": 308081
+    },
+    {
+      "slot": 620,
+      "file": "m0620.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 5.33,
+      "bytes": 295807
+    },
+    {
+      "slot": 621,
+      "file": "m0621.jpg",
+      "kind": "dtp_spread",
+      "bytes": 279907
+    },
+    {
+      "slot": 622,
+      "file": "m0622.jpg",
+      "kind": "dtp_spread",
+      "bytes": 308994
+    },
+    {
+      "slot": 623,
+      "file": "m0623.jpg",
+      "kind": "dtp_spread",
+      "bytes": 273242
+    },
+    {
+      "slot": 624,
+      "file": "m0624.jpg",
+      "kind": "dtp_spread",
+      "bytes": 329431
+    },
+    {
+      "slot": 625,
+      "file": "m0625.jpg",
+      "kind": "dtp_spread",
+      "bytes": 314584
+    },
+    {
+      "slot": 626,
+      "file": "m0626.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231699
+    },
+    {
+      "slot": 627,
+      "file": "m0627.jpg",
+      "kind": "dtp_spread",
+      "bytes": 260800
+    },
+    {
+      "slot": 628,
+      "file": "m0628.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303312
+    },
+    {
+      "slot": 629,
+      "file": "m0629.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231692
+    },
+    {
+      "slot": 630,
+      "file": "m0630.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 6.06,
+      "bytes": 477706
+    },
+    {
+      "slot": 631,
+      "file": "m0631.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239541
+    },
+    {
+      "slot": 632,
+      "file": "m0632.jpg",
+      "kind": "dtp_spread",
+      "bytes": 326271
+    },
+    {
+      "slot": 633,
+      "file": "m0633.jpg",
+      "kind": "dtp_spread",
+      "bytes": 333317
+    },
+    {
+      "slot": 634,
+      "file": "m0634.jpg",
+      "kind": "dtp_spread",
+      "bytes": 326938
+    },
+    {
+      "slot": 635,
+      "file": "m0635.jpg",
+      "kind": "dtp_spread",
+      "bytes": 298135
+    },
+    {
+      "slot": 636,
+      "file": "m0636.jpg",
+      "kind": "dtp_spread",
+      "bytes": 327807
+    },
+    {
+      "slot": 637,
+      "file": "m0637.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317920
+    },
+    {
+      "slot": 638,
+      "file": "m0638.jpg",
+      "kind": "dtp_spread",
+      "bytes": 315695
+    },
+    {
+      "slot": 639,
+      "file": "m0639.jpg",
+      "kind": "dtp_spread",
+      "bytes": 219851
+    },
+    {
+      "slot": 640,
+      "file": "m0640.jpg",
+      "kind": "dtp_spread",
+      "bytes": 78256
+    },
+    {
+      "slot": 641,
+      "file": "m0641.jpg",
+      "kind": "dtp_spread",
+      "bytes": 210443
+    },
+    {
+      "slot": 642,
+      "file": "m0642.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.04,
+      "bytes": 304913
+    },
+    {
+      "slot": 643,
+      "file": "m0643.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307106
+    },
+    {
+      "slot": 644,
+      "file": "m0644.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286529
+    },
+    {
+      "slot": 645,
+      "file": "m0645.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300115
+    },
+    {
+      "slot": 646,
+      "file": "m0646.jpg",
+      "kind": "dtp_spread",
+      "bytes": 242319
+    },
+    {
+      "slot": 647,
+      "file": "m0647.jpg",
+      "kind": "dtp_spread",
+      "bytes": 245870
+    },
+    {
+      "slot": 648,
+      "file": "m0648.jpg",
+      "kind": "dtp_spread",
+      "bytes": 195424
+    },
+    {
+      "slot": 649,
+      "file": "m0649.jpg",
+      "kind": "dtp_spread",
+      "bytes": 280885
+    },
+    {
+      "slot": 650,
+      "file": "m0650.jpg",
+      "kind": "dtp_spread",
+      "bytes": 291660
+    },
+    {
+      "slot": 651,
+      "file": "m0651.jpg",
+      "kind": "dtp_spread",
+      "bytes": 264042
+    },
+    {
+      "slot": 652,
+      "file": "m0652.jpg",
+      "kind": "dtp_spread",
+      "bytes": 253662
+    },
+    {
+      "slot": 653,
+      "file": "m0653.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.04,
+      "bytes": 275098
+    },
+    {
+      "slot": 654,
+      "file": "m0654.jpg",
+      "kind": "dtp_spread",
+      "bytes": 330506
+    },
+    {
+      "slot": 655,
+      "file": "m0655.jpg",
+      "kind": "dtp_spread",
+      "bytes": 253252
+    },
+    {
+      "slot": 656,
+      "file": "m0656.jpg",
+      "kind": "dtp_spread",
+      "bytes": 293653
+    },
+    {
+      "slot": 657,
+      "file": "m0657.jpg",
+      "kind": "dtp_spread",
+      "bytes": 229782
+    },
+    {
+      "slot": 658,
+      "file": "m0658.jpg",
+      "kind": "dtp_spread",
+      "bytes": 216864
+    },
+    {
+      "slot": 659,
+      "file": "m0659.jpg",
+      "kind": "dtp_spread",
+      "bytes": 299081
+    },
+    {
+      "slot": 660,
+      "file": "m0660.jpg",
+      "kind": "dtp_spread",
+      "bytes": 295008
+    },
+    {
+      "slot": 661,
+      "file": "m0661.jpg",
+      "kind": "dtp_spread",
+      "bytes": 282730
+    },
+    {
+      "slot": 662,
+      "file": "m0662.jpg",
+      "kind": "dtp_spread",
+      "bytes": 350249
+    },
+    {
+      "slot": 663,
+      "file": "m0663.jpg",
+      "kind": "dtp_spread",
+      "bytes": 301423
+    },
+    {
+      "slot": 664,
+      "file": "m0664.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.08,
+      "bytes": 485345
+    },
+    {
+      "slot": 665,
+      "file": "m0665.jpg",
+      "kind": "dtp_spread",
+      "bytes": 341665
+    },
+    {
+      "slot": 666,
+      "file": "m0666.jpg",
+      "kind": "dtp_spread",
+      "bytes": 220158
+    },
+    {
+      "slot": 667,
+      "file": "m0667.jpg",
+      "kind": "dtp_spread",
+      "bytes": 213240
+    },
+    {
+      "slot": 668,
+      "file": "m0668.jpg",
+      "kind": "dtp_spread",
+      "bytes": 207741
+    },
+    {
+      "slot": 669,
+      "file": "m0669.jpg",
+      "kind": "dtp_spread",
+      "bytes": 276784
+    },
+    {
+      "slot": 670,
+      "file": "m0670.jpg",
+      "kind": "dtp_spread",
+      "bytes": 341279
+    },
+    {
+      "slot": 671,
+      "file": "m0671.jpg",
+      "kind": "dtp_spread",
+      "bytes": 354052
+    },
+    {
+      "slot": 672,
+      "file": "m0672.jpg",
+      "kind": "dtp_spread",
+      "bytes": 242048
+    },
+    {
+      "slot": 673,
+      "file": "m0673.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 2.93,
+      "bytes": 739852
+    },
+    {
+      "slot": 674,
+      "file": "m0674.jpg",
+      "kind": "dtp_spread",
+      "bytes": 400322
+    },
+    {
+      "slot": 675,
+      "file": "m0675.jpg",
+      "kind": "dtp_spread",
+      "bytes": 286889
+    },
+    {
+      "slot": 676,
+      "file": "m0676.jpg",
+      "kind": "dtp_spread",
+      "bytes": 132571
+    },
+    {
+      "slot": 677,
+      "file": "m0677.jpg",
+      "kind": "dtp_spread",
+      "bytes": 275187
+    },
+    {
+      "slot": 678,
+      "file": "m0678.jpg",
+      "kind": "dtp_spread",
+      "bytes": 355234
+    },
+    {
+      "slot": 679,
+      "file": "m0679.jpg",
+      "kind": "dtp_spread",
+      "bytes": 347787
+    },
+    {
+      "slot": 680,
+      "file": "m0680.jpg",
+      "kind": "dtp_spread",
+      "bytes": 316031
+    },
+    {
+      "slot": 681,
+      "file": "m0681.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221323
+    },
+    {
+      "slot": 682,
+      "file": "m0682.jpg",
+      "kind": "dtp_spread",
+      "bytes": 387015
+    },
+    {
+      "slot": 683,
+      "file": "m0683.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278786
+    },
+    {
+      "slot": 684,
+      "file": "m0684.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307595
+    },
+    {
+      "slot": 685,
+      "file": "m0685.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281348
+    },
+    {
+      "slot": 686,
+      "file": "m0686.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313200
+    },
+    {
+      "slot": 687,
+      "file": "m0687.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278967
+    },
+    {
+      "slot": 688,
+      "file": "m0688.jpg",
+      "kind": "dtp_spread",
+      "bytes": 353205
+    },
+    {
+      "slot": 689,
+      "file": "m0689.jpg",
+      "kind": "dtp_spread",
+      "bytes": 359424
+    },
+    {
+      "slot": 690,
+      "file": "m0690.jpg",
+      "kind": "dtp_spread",
+      "bytes": 339341
+    },
+    {
+      "slot": 691,
+      "file": "m0691.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 3.7,
+      "bytes": 228727
+    },
+    {
+      "slot": 692,
+      "file": "m0692.jpg",
+      "kind": "dtp_spread",
+      "bytes": 183979
+    },
+    {
+      "slot": 693,
+      "file": "m0693.jpg",
+      "kind": "dtp_spread",
+      "bytes": 343753
+    },
+    {
+      "slot": 694,
+      "file": "m0694.jpg",
+      "kind": "dtp_spread",
+      "bytes": 254798
+    },
+    {
+      "slot": 695,
+      "file": "m0695.jpg",
+      "kind": "dtp_spread",
+      "bytes": 287445
+    },
+    {
+      "slot": 696,
+      "file": "m0696.jpg",
+      "kind": "dtp_spread",
+      "bytes": 249117
+    },
+    {
+      "slot": 697,
+      "file": "m0697.jpg",
+      "kind": "dtp_spread",
+      "bytes": 280838
+    },
+    {
+      "slot": 698,
+      "file": "m0698.jpg",
+      "kind": "dtp_spread",
+      "bytes": 239215
+    },
+    {
+      "slot": 699,
+      "file": "m0699.jpg",
+      "kind": "dtp_spread",
+      "bytes": 353048
+    },
+    {
+      "slot": 700,
+      "file": "m0700.jpg",
+      "kind": "dtp_spread",
+      "bytes": 285614
+    },
+    {
+      "slot": 701,
+      "file": "m0701.jpg",
+      "kind": "dtp_spread",
+      "bytes": 208254
+    },
+    {
+      "slot": 702,
+      "file": "m0702.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307797
+    },
+    {
+      "slot": 703,
+      "file": "m0703.jpg",
+      "kind": "dtp_spread",
+      "bytes": 294435
+    },
+    {
+      "slot": 704,
+      "file": "m0704.jpg",
+      "kind": "dtp_spread",
+      "bytes": 265535
+    },
+    {
+      "slot": 705,
+      "file": "m0705.jpg",
+      "kind": "dtp_spread",
+      "bytes": 306467
+    },
+    {
+      "slot": 706,
+      "file": "m0706.jpg",
+      "kind": "dtp_spread",
+      "bytes": 276901
+    },
+    {
+      "slot": 707,
+      "file": "m0707.jpg",
+      "kind": "dtp_spread",
+      "bytes": 198691
+    },
+    {
+      "slot": 708,
+      "file": "m0708.jpg",
+      "kind": "dtp_spread",
+      "bytes": 291967
+    },
+    {
+      "slot": 709,
+      "file": "m0709.jpg",
+      "kind": "dtp_spread",
+      "bytes": 245968
+    },
+    {
+      "slot": 710,
+      "file": "m0710.jpg",
+      "kind": "dtp_spread",
+      "bytes": 258186
+    },
+    {
+      "slot": 711,
+      "file": "m0711.jpg",
+      "kind": "dtp_spread",
+      "bytes": 272538
+    },
+    {
+      "slot": 712,
+      "file": "m0712.jpg",
+      "kind": "dtp_spread",
+      "bytes": 288458
+    },
+    {
+      "slot": 713,
+      "file": "m0713.jpg",
+      "kind": "gif_flipbook",
+      "frames": 14,
+      "fps": 5.56,
+      "bytes": 276843
+    },
+    {
+      "slot": 714,
+      "file": "m0714.jpg",
+      "kind": "dtp_spread",
+      "bytes": 300728
+    },
+    {
+      "slot": 715,
+      "file": "m0715.jpg",
+      "kind": "dtp_spread",
+      "bytes": 263890
+    },
+    {
+      "slot": 716,
+      "file": "m0716.jpg",
+      "kind": "dtp_spread",
+      "bytes": 304012
+    },
+    {
+      "slot": 717,
+      "file": "m0717.jpg",
+      "kind": "dtp_spread",
+      "bytes": 281931
+    },
+    {
+      "slot": 718,
+      "file": "m0718.jpg",
+      "kind": "dtp_spread",
+      "bytes": 288547
+    },
+    {
+      "slot": 719,
+      "file": "m0719.jpg",
+      "kind": "dtp_spread",
+      "bytes": 331274
+    },
+    {
+      "slot": 720,
+      "file": "m0720.jpg",
+      "kind": "dtp_spread",
+      "bytes": 216359
+    },
+    {
+      "slot": 721,
+      "file": "m0721.jpg",
+      "kind": "gif_flipbook",
+      "frames": 2,
+      "fps": 1.0,
+      "bytes": 47535
+    },
+    {
+      "slot": 722,
+      "file": "m0722.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310977
+    },
+    {
+      "slot": 723,
+      "file": "m0723.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231790
+    },
+    {
+      "slot": 724,
+      "file": "m0724.jpg",
+      "kind": "dtp_spread",
+      "bytes": 226824
+    },
+    {
+      "slot": 725,
+      "file": "m0725.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278833
+    },
+    {
+      "slot": 726,
+      "file": "m0726.jpg",
+      "kind": "dtp_spread",
+      "bytes": 210804
+    },
+    {
+      "slot": 727,
+      "file": "m0727.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307696
+    },
+    {
+      "slot": 728,
+      "file": "m0728.jpg",
+      "kind": "dtp_spread",
+      "bytes": 361124
+    },
+    {
+      "slot": 729,
+      "file": "m0729.jpg",
+      "kind": "gif_flipbook",
+      "frames": 5,
+      "fps": 1.0,
+      "bytes": 92386
+    },
+    {
+      "slot": 730,
+      "file": "m0730.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313099
+    },
+    {
+      "slot": 731,
+      "file": "m0731.jpg",
+      "kind": "dtp_spread",
+      "bytes": 277850
+    },
+    {
+      "slot": 732,
+      "file": "m0732.jpg",
+      "kind": "dtp_spread",
+      "bytes": 234426
+    },
+    {
+      "slot": 733,
+      "file": "m0733.jpg",
+      "kind": "dtp_spread",
+      "bytes": 193576
+    },
+    {
+      "slot": 734,
+      "file": "m0734.jpg",
+      "kind": "dtp_spread",
+      "bytes": 306900
+    },
+    {
+      "slot": 735,
+      "file": "m0735.jpg",
+      "kind": "dtp_spread",
+      "bytes": 240643
+    },
+    {
+      "slot": 736,
+      "file": "m0736.jpg",
+      "kind": "dtp_spread",
+      "bytes": 235310
+    },
+    {
+      "slot": 737,
+      "file": "m0737.jpg",
+      "kind": "dtp_spread",
+      "bytes": 339887
+    },
+    {
+      "slot": 738,
+      "file": "m0738.jpg",
+      "kind": "gif_flipbook",
+      "frames": 16,
+      "fps": 4.17,
+      "bytes": 371094
+    },
+    {
+      "slot": 739,
+      "file": "m0739.jpg",
+      "kind": "dtp_spread",
+      "bytes": 292223
+    },
+    {
+      "slot": 740,
+      "file": "m0740.jpg",
+      "kind": "dtp_spread",
+      "bytes": 307625
+    },
+    {
+      "slot": 741,
+      "file": "m0741.jpg",
+      "kind": "dtp_spread",
+      "bytes": 208120
+    },
+    {
+      "slot": 742,
+      "file": "m0742.jpg",
+      "kind": "dtp_spread",
+      "bytes": 242579
+    },
+    {
+      "slot": 743,
+      "file": "m0743.jpg",
+      "kind": "dtp_spread",
+      "bytes": 258527
+    },
+    {
+      "slot": 744,
+      "file": "m0744.jpg",
+      "kind": "dtp_spread",
+      "bytes": 227717
+    },
+    {
+      "slot": 745,
+      "file": "m0745.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230070
+    },
+    {
+      "slot": 746,
+      "file": "m0746.jpg",
+      "kind": "dtp_spread",
+      "bytes": 221117
+    },
+    {
+      "slot": 747,
+      "file": "m0747.jpg",
+      "kind": "dtp_spread",
+      "bytes": 303517
+    },
+    {
+      "slot": 748,
+      "file": "m0748.jpg",
+      "kind": "dtp_spread",
+      "bytes": 248601
+    },
+    {
+      "slot": 749,
+      "file": "m0749.jpg",
+      "kind": "dtp_spread",
+      "bytes": 230858
+    },
+    {
+      "slot": 750,
+      "file": "m0750.jpg",
+      "kind": "dtp_spread",
+      "bytes": 333023
+    },
+    {
+      "slot": 751,
+      "file": "m0751.jpg",
+      "kind": "dtp_spread",
+      "bytes": 166243
+    },
+    {
+      "slot": 752,
+      "file": "m0752.jpg",
+      "kind": "dtp_spread",
+      "bytes": 268622
+    },
+    {
+      "slot": 753,
+      "file": "m0753.jpg",
+      "kind": "dtp_spread",
+      "bytes": 380826
+    },
+    {
+      "slot": 754,
+      "file": "m0754.jpg",
+      "kind": "dtp_spread",
+      "bytes": 363318
+    },
+    {
+      "slot": 755,
+      "file": "m0755.jpg",
+      "kind": "dtp_spread",
+      "bytes": 404761
+    },
+    {
+      "slot": 756,
+      "file": "m0756.jpg",
+      "kind": "dtp_spread",
+      "bytes": 219915
+    },
+    {
+      "slot": 757,
+      "file": "m0757.jpg",
+      "kind": "dtp_spread",
+      "bytes": 344368
+    },
+    {
+      "slot": 758,
+      "file": "m0758.jpg",
+      "kind": "dtp_spread",
+      "bytes": 349806
+    },
+    {
+      "slot": 759,
+      "file": "m0759.jpg",
+      "kind": "dtp_spread",
+      "bytes": 338424
+    },
+    {
+      "slot": 760,
+      "file": "m0760.jpg",
+      "kind": "dtp_spread",
+      "bytes": 397819
+    },
+    {
+      "slot": 761,
+      "file": "m0761.jpg",
+      "kind": "dtp_spread",
+      "bytes": 395725
+    },
+    {
+      "slot": 762,
+      "file": "m0762.jpg",
+      "kind": "dtp_spread",
+      "bytes": 387227
+    },
+    {
+      "slot": 763,
+      "file": "m0763.jpg",
+      "kind": "dtp_spread",
+      "bytes": 346285
+    },
+    {
+      "slot": 764,
+      "file": "m0764.jpg",
+      "kind": "dtp_spread",
+      "bytes": 309962
+    },
+    {
+      "slot": 765,
+      "file": "m0765.jpg",
+      "kind": "dtp_spread",
+      "bytes": 397555
+    },
+    {
+      "slot": 766,
+      "file": "m0766.jpg",
+      "kind": "dtp_spread",
+      "bytes": 431574
+    },
+    {
+      "slot": 767,
+      "file": "m0767.jpg",
+      "kind": "dtp_spread",
+      "bytes": 452373
+    },
+    {
+      "slot": 768,
+      "file": "m0768.jpg",
+      "kind": "dtp_spread",
+      "bytes": 402730
+    },
+    {
+      "slot": 769,
+      "file": "m0769.jpg",
+      "kind": "dtp_spread",
+      "bytes": 438677
+    },
+    {
+      "slot": 770,
+      "file": "m0770.jpg",
+      "kind": "dtp_spread",
+      "bytes": 418127
+    },
+    {
+      "slot": 771,
+      "file": "m0771.jpg",
+      "kind": "dtp_spread",
+      "bytes": 313815
+    },
+    {
+      "slot": 772,
+      "file": "m0772.jpg",
+      "kind": "dtp_spread",
+      "bytes": 77535
+    },
+    {
+      "slot": 773,
+      "file": "m0773.jpg",
+      "kind": "dtp_spread",
+      "bytes": 304705
+    },
+    {
+      "slot": 774,
+      "file": "m0774.jpg",
+      "kind": "dtp_spread",
+      "bytes": 302139
+    },
+    {
+      "slot": 775,
+      "file": "m0775.jpg",
+      "kind": "dtp_spread",
+      "bytes": 289438
+    },
+    {
+      "slot": 776,
+      "file": "m0776.jpg",
+      "kind": "dtp_spread",
+      "bytes": 185769
+    },
+    {
+      "slot": 777,
+      "file": "m0777.jpg",
+      "kind": "dtp_spread",
+      "bytes": 316259
+    },
+    {
+      "slot": 778,
+      "file": "m0778.jpg",
+      "kind": "dtp_spread",
+      "bytes": 261119
+    },
+    {
+      "slot": 779,
+      "file": "m0779.jpg",
+      "kind": "dtp_spread",
+      "bytes": 326587
+    },
+    {
+      "slot": 780,
+      "file": "m0780.jpg",
+      "kind": "dtp_spread",
+      "bytes": 336428
+    },
+    {
+      "slot": 781,
+      "file": "m0781.jpg",
+      "kind": "dtp_spread",
+      "bytes": 294234
+    },
+    {
+      "slot": 782,
+      "file": "m0782.jpg",
+      "kind": "dtp_spread",
+      "bytes": 305562
+    },
+    {
+      "slot": 783,
+      "file": "m0783.jpg",
+      "kind": "dtp_spread",
+      "bytes": 320853
+    },
+    {
+      "slot": 784,
+      "file": "m0784.jpg",
+      "kind": "dtp_spread",
+      "bytes": 226853
+    },
+    {
+      "slot": 785,
+      "file": "m0785.jpg",
+      "kind": "dtp_spread",
+      "bytes": 345637
+    },
+    {
+      "slot": 786,
+      "file": "m0786.jpg",
+      "kind": "dtp_spread",
+      "bytes": 342510
+    },
+    {
+      "slot": 787,
+      "file": "m0787.jpg",
+      "kind": "dtp_spread",
+      "bytes": 380324
+    },
+    {
+      "slot": 788,
+      "file": "m0788.jpg",
+      "kind": "dtp_spread",
+      "bytes": 231368
+    },
+    {
+      "slot": 789,
+      "file": "m0789.jpg",
+      "kind": "dtp_spread",
+      "bytes": 317362
+    },
+    {
+      "slot": 790,
+      "file": "m0790.jpg",
+      "kind": "dtp_spread",
+      "bytes": 390949
+    },
+    {
+      "slot": 791,
+      "file": "m0791.jpg",
+      "kind": "dtp_spread",
+      "bytes": 349908
+    },
+    {
+      "slot": 792,
+      "file": "m0792.jpg",
+      "kind": "dtp_spread",
+      "bytes": 328911
+    },
+    {
+      "slot": 793,
+      "file": "m0793.jpg",
+      "kind": "dtp_spread",
+      "bytes": 358578
+    },
+    {
+      "slot": 794,
+      "file": "m0794.jpg",
+      "kind": "dtp_spread",
+      "bytes": 155154
+    },
+    {
+      "slot": 795,
+      "file": "m0795.jpg",
+      "kind": "dtp_spread",
+      "bytes": 310718
+    },
+    {
+      "slot": 796,
+      "file": "m0796.jpg",
+      "kind": "dtp_spread",
+      "bytes": 343129
+    },
+    {
+      "slot": 797,
+      "file": "m0797.jpg",
+      "kind": "dtp_spread",
+      "bytes": 389731
+    },
+    {
+      "slot": 798,
+      "file": "m0798.jpg",
+      "kind": "dtp_spread",
+      "bytes": 376197
+    },
+    {
+      "slot": 799,
+      "file": "m0799.jpg",
+      "kind": "dtp_spread",
+      "bytes": 403290
+    },
+    {
+      "slot": 800,
+      "file": "m0800.jpg",
+      "kind": "dtp_spread",
+      "bytes": 278379
+    },
+    {
+      "slot": 801,
+      "file": "m0801.jpg",
+      "kind": "dtp_spread",
+      "bytes": 78318
+    }
+  ]
+}
